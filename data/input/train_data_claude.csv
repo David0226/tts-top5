@@ -1,0 +1,1000 @@
+Index,Query(한글),LLM Output
+P1001,오늘 하루 정말 좋았어,<function_MR>()<end>
+P1002,새로운 취미 시작해서 기분이 좋아,<function_MR>()<end>
+P1003,친구랑 맛있는 음식 먹었더니 행복해,<function_MR>()<end>
+P1004,요즘 운동하는 재미에 푹 빠져있어,<function_MR>()<end>
+P1005,새로 배운 요리가 대박 맛있더라,<function_MR>()<end>
+P1006,주말에 여행 계획 세우고 있어,<function_MR>()<end>
+P1007,오늘 회사에서 칭찬받아서 기뻐,<function_MR>()<end>
+P1008,새로운 책 읽는데 너무 재밌어,<function_MR>()<end>
+P1009,가족들과 시간 보내는 게 제일 좋아,<function_MR>()<end>
+P1010,오늘 날씨가 너무 좋아서 산책했어,<function_MR>()<end>
+P1011,드라마 정주행하느라 밤새웠어,<function_MR>()<end>
+P1012,새로운 카페 발견했는데 분위기 최고야,<function_MR>()<end>
+P1013,오늘 하루종일 집에서 쉬었더니 개운해,<function_MR>()<end>
+P1014,친구가 추천해준 영화 봤는데 감동적이었어,<function_MR>()<end>
+P1015,새로 산 옷이 너무 마음에 들어,<function_MR>()<end>
+P1016,현재 날씨 어때?,<function_MO>(timeframe=0, location="0")<end>
+P1017,지금 밖에 날씨 좀 알려줘,<function_MO>(timeframe=0, location="0")<end>
+P1018,오늘 비 올까요?,<function_MO>(timeframe=0, location="0")<end>
+P1019,내일 날씨 어떨까,<function_MO>(timeframe=1, location="0")<end>
+P1020,내일 비 오나요,<function_MO>(timeframe=1, location="0")<end>
+P1021,주말 날씨 어떨지 궁금해,<function_MO>(timeframe=2, location="0")<end>
+P1022,월요일 날씨 알려줘,<function_MO>(timeframe=3, location="0")<end>
+P1023,화요일 날씨는 어떨까요,<function_MO>(timeframe=4, location="0")<end>
+P1024,수요일 날씨 확인해줄래,<function_MO>(timeframe=5, location="0")<end>
+P1025,목요일 날씨 어떨지 보여줘,<function_MO>(timeframe=6, location="0")<end>
+P1026,금요일 날씨 좀 알려주세요,<function_MO>(timeframe=7, location="0")<end>
+P1027,토요일 날씨 어떨까,<function_MO>(timeframe=8, location="0")<end>
+P1028,서울 날씨 어때,<function_MO>(timeframe=0, location="서울")<end>
+P1029,부산 현재 날씨 알려줘,<function_MO>(timeframe=0, location="부산")<end>
+P1030,대구 오늘 날씨 어떤가요,<function_MO>(timeframe=0, location="대구")<end>
+P1031,인천 내일 날씨 궁금해,<function_MO>(timeframe=1, location="인천")<end>
+P1032,광주 주말 날씨 어떨까,<function_MO>(timeframe=2, location="광주")<end>
+P1033,대전 월요일 날씨 확인해줘,<function_MO>(timeframe=3, location="대전")<end>
+P1034,울산 화요일 날씨는 어떨까요,<function_MO>(timeframe=4, location="울산")<end>
+P1035,수원 수요일 날씨 알려주세요,<function_MO>(timeframe=5, location="수원")<end>
+P1036,창원 목요일 날씨 어떨지 보여줘,<function_MO>(timeframe=6, location="창원")<end>
+P1037,성남 금요일 날씨 궁금합니다,<function_MO>(timeframe=7, location="성남")<end>
+P1038,고양 토요일 날씨 어떨까요,<function_MO>(timeframe=8, location="고양")<end>
+P1039,도쿄 현재 날씨 어때,<function_MO>(timeframe=0, location="도쿄")<end>
+P1040,베이징 내일 날씨 알려줘,<function_MO>(timeframe=1, location="베이징")<end>
+P1041,상하이 주말 날씨 궁금해,<function_MO>(timeframe=2, location="상하이")<end>
+P1042,홍콩 월요일 날씨 어떨까,<function_MO>(timeframe=3, location="홍콩")<end>
+P1043,타이베이 화요일 날씨 확인해줘,<function_MO>(timeframe=4, location="타이베이")<end>
+P1044,싱가포르 수요일 날씨 어떨까요,<function_MO>(timeframe=5, location="싱가포르")<end>
+P1045,방콕 목요일 날씨 알려주세요,<function_MO>(timeframe=6, location="방콕")<end>
+P1046,쿠알라룸푸르 금요일 날씨 어떨지 보여줘,<function_MO>(timeframe=7, location="쿠알라룸푸르")<end>
+P1047,하노이 토요일 날씨 궁금합니다,<function_MO>(timeframe=8, location="하노이")<end>
+P1048,런던 현재 날씨 어때요,<function_MO>(timeframe=0, location="런던")<end>
+P1049,파리 내일 날씨 알려줘,<function_MO>(timeframe=1, location="파리")<end>
+P1050,베를린 주말 날씨 어떨까,<function_MO>(timeframe=2, location="베를린")<end>
+P1051,현재 공기질 어때?,<function_IO>(timeframe=0, location="0")<end>
+P1052,지금 공기 상태 좀 알려줘,<function_IO>(timeframe=0, location="0")<end>
+P1053,오늘 미세먼지 괜찮나요?,<function_IO>(timeframe=0, location="0")<end>
+P1054,내일 공기질 어떨까,<function_IO>(timeframe=1, location="0")<end>
+P1055,내일 대기질 좋을까요,<function_IO>(timeframe=1, location="0")<end>
+P1056,주말 공기질 어떨지 궁금해,<function_IO>(timeframe=2, location="0")<end>
+P1057,월요일 공기질 알려줘,<function_IO>(timeframe=3, location="0")<end>
+P1058,화요일 미세먼지 어떨까요,<function_IO>(timeframe=4, location="0")<end>
+P1059,수요일 대기질 확인해줄래,<function_IO>(timeframe=5, location="0")<end>
+P1060,목요일 공기질 어떨지 보여줘,<function_IO>(timeframe=6, location="0")<end>
+P1061,금요일 공기질 좀 알려주세요,<function_IO>(timeframe=7, location="0")<end>
+P1062,토요일 대기질 어떨까,<function_IO>(timeframe=8, location="0")<end>
+P1063,서울 공기질 어때,<function_IO>(timeframe=0, location="서울")<end>
+P1064,부산 현재 대기질 알려줘,<function_IO>(timeframe=0, location="부산")<end>
+P1065,대구 오늘 공기질 어떤가요,<function_IO>(timeframe=0, location="대구")<end>
+P1066,인천 내일 공기질 궁금해,<function_IO>(timeframe=1, location="인천")<end>
+P1067,광주 주말 미세먼지 어떨까,<function_IO>(timeframe=2, location="광주")<end>
+P1068,대전 월요일 공기질 확인해줘,<function_IO>(timeframe=3, location="대전")<end>
+P1069,울산 화요일 대기질은 어떨까요,<function_IO>(timeframe=4, location="울산")<end>
+P1070,수원 수요일 공기질 알려주세요,<function_IO>(timeframe=5, location="수원")<end>
+P1071,창원 목요일 미세먼지 어떨지 보여줘,<function_IO>(timeframe=6, location="창원")<end>
+P1072,성남 금요일 공기질 궁금합니다,<function_IO>(timeframe=7, location="성남")<end>
+P1073,고양 토요일 대기질 어떨까요,<function_IO>(timeframe=8, location="고양")<end>
+P1074,도쿄 현재 공기질 어때,<function_IO>(timeframe=0, location="도쿄")<end>
+P1075,베이징 내일 대기질 알려줘,<function_IO>(timeframe=1, location="베이징")<end>
+P1076,상하이 주말 공기질 궁금해,<function_IO>(timeframe=2, location="상하이")<end>
+P1077,홍콩 월요일 미세먼지 어떨까,<function_IO>(timeframe=3, location="홍콩")<end>
+P1078,타이베이 화요일 공기질 확인해줘,<function_IO>(timeframe=4, location="타이베이")<end>
+P1079,싱가포르 수요일 대기질 어떨까요,<function_IO>(timeframe=5, location="싱가포르")<end>
+P1080,방콕 목요일 공기질 알려주세요,<function_IO>(timeframe=6, location="방콕")<end>
+P1081,쿠알라룸푸르 금요일 미세먼지 어떨지 보여줘,<function_IO>(timeframe=7, location="쿠알라룸푸르")<end>
+P1082,하노이 토요일 공기질 궁금합니다,<function_IO>(timeframe=8, location="하노이")<end>
+P1083,런던 현재 대기질 어때요,<function_IO>(timeframe=0, location="런던")<end>
+P1084,파리 내일 공기질 알려줘,<function_IO>(timeframe=1, location="파리")<end>
+P1085,베를린 주말 미세먼지 어떨까,<function_IO>(timeframe=2, location="베를린")<end>
+P1086,로마 월요일 공기질 확인해줘,<function_IO>(timeframe=3, location="로마")<end>
+P1087,바르셀로나 화요일 대기질 어떨까요,<function_IO>(timeframe=4, location="바르셀로나")<end>
+P1088,암스테르담 수요일 공기질 알려주세요,<function_IO>(timeframe=5, location="암스테르담")<end>
+P1089,뉴욕 목요일 미세먼지 어떨지 보여줘,<function_IO>(timeframe=6, location="뉴욕")<end>
+P1090,로스앤젤레스 금요일 공기질 궁금합니다,<function_IO>(timeframe=7, location="로스앤젤레스")<end>
+P1091,토론토 토요일 대기질 어떨까요,<function_IO>(timeframe=8, location="토론토")<end>
+P1092,밴쿠버 현재 공기질 어때,<function_IO>(timeframe=0, location="밴쿠버")<end>
+P1093,시드니 내일 공기질 알려줘,<function_IO>(timeframe=1, location="시드니")<end>
+P1094,멜버른 주말 미세먼지 궁금해,<function_IO>(timeframe=2, location="멜버른")<end>
+P1095,두바이 월요일 공기질 어떨까,<function_IO>(timeframe=3, location="두바이")<end>
+P1096,모스크바 화요일 대기질 확인해줘,<function_IO>(timeframe=4, location="모스크바")<end>
+P1097,오늘 스트레스가 많았는데 그래도 버텨냈어,<function_MR>()<end>
+P1098,새로운 습관을 만들려고 노력하고 있어,<function_MR>()<end>
+P1099,주말에 가족들과 좋은 시간 보낼 예정이야,<function_MR>()<end>
+P1100,오늘 정말 감사한 일들이 많았어,<function_MR>()<end>
+P1101,오늘 하루 참 좋았다이가,<function_MR>()<end>
+P1102,새로운 취미 시작해가지고 기분이 조이소,<function_MR>()<end>
+P1103,친구랑 맛난 거 먹고 왔는데 기분 째지네이,<function_MR>()<end>
+P1104,요즘 운동하는 재미가 쏠쏠하이소,<function_MR>()<end>
+P1105,새로 배운 요리가 대박 맛나데이,<function_MR>()<end>
+P1106,현재 날씨 어찌 되나?,<function_MO>(timeframe=0, location="0")<end>
+P1107,지금 밖에 날씨 좀 알려주시소,<function_MO>(timeframe=0, location="0")<end>
+P1108,오늘 비 올끼고?,<function_MO>(timeframe=0, location="0")<end>
+P1109,내일 날씨 어떨끼노,<function_MO>(timeframe=1, location="0")<end>
+P1110,부산 현재 날씨 알려주이소,<function_MO>(timeframe=0, location="부산")<end>
+P1111,대구 오늘 날씨 어떤가이,<function_MO>(timeframe=0, location="대구")<end>
+P1112,울산 내일 날씨 궁금하데이,<function_MO>(timeframe=1, location="울산")<end>
+P1113,창원 주말 날씨 어떨끼고,<function_MO>(timeframe=2, location="창원")<end>
+P1114,현재 공기질 어찌 되노?,<function_IO>(timeframe=0, location="0")<end>
+P1115,지금 공기 상태 좀 알려주시소,<function_IO>(timeframe=0, location="0")<end>
+P1116,부산 공기질 어떤데이,<function_IO>(timeframe=0, location="부산")<end>
+P1117,대구 오늘 미세먼지 괜찮나이,<function_IO>(timeframe=0, location="대구")<end>
+P1118,울산 내일 공기질 좋을끼고,<function_IO>(timeframe=1, location="울산")<end>
+P1119,창원 주말 대기질 어떨끼노,<function_IO>(timeframe=2, location="창원")<end>
+P1120,오늘 하루 참 좋았어잉,<function_MR>()<end>
+P1121,새로운 취미 시작해서 기분이 좋어라잉,<function_MR>()<end>
+P1122,친구랑 맛있는 거 먹어서 행복해라,<function_MR>()<end>
+P1123,요즘 운동하는 재미가 쏠쏠허게,<function_MR>()<end>
+P1124,새로 배운 요리가 대박 맛있어잉게,<function_MR>()<end>
+P1125,현재 날씨 어떠허고?,<function_MO>(timeframe=0, location="0")<end>
+P1126,지금 밖에 날씨 좀 알려주랑게,<function_MO>(timeframe=0, location="0")<end>
+P1127,오늘 비 올끼여?,<function_MO>(timeframe=0, location="0")<end>
+P1128,내일 날씨 어떨랑게,<function_MO>(timeframe=1, location="0")<end>
+P1129,광주 현재 날씨 알려주시여,<function_MO>(timeframe=0, location="광주")<end>
+P1130,전주 오늘 날씨 어떤지게,<function_MO>(timeframe=0, location="전주")<end>
+P1131,목포 내일 날씨 궁금허게,<function_MO>(timeframe=1, location="목포")<end>
+P1132,순천 주말 날씨 어떨끼고,<function_MO>(timeframe=2, location="순천")<end>
+P1133,현재 공기질 어떠허고?,<function_IO>(timeframe=0, location="0")<end>
+P1134,지금 공기 상태 좀 알려주랑게,<function_IO>(timeframe=0, location="0")<end>
+P1135,광주 공기질 어떤지여,<function_IO>(timeframe=0, location="광주")<end>
+P1136,전주 오늘 미세먼지 괜찮나게,<function_IO>(timeframe=0, location="전주")<end>
+P1137,목포 내일 공기질 좋을끼여,<function_IO>(timeframe=1, location="목포")<end>
+P1138,순천 주말 대기질 어떨랑게,<function_IO>(timeframe=2, location="순천")<end>
+P1139,오늘 하루 참 좋았어유,<function_MR>()<end>
+P1140,새로운 취미 시작해서 기분이 조아유,<function_MR>()<end>
+P1141,친구랑 맛있는 거 먹어서 행복허유,<function_MR>()<end>
+P1142,요즘 운동하는 재미가 쏠쏠허니,<function_MR>()<end>
+P1143,새로 배운 요리가 대박 맛나다유,<function_MR>()<end>
+P1144,현재 날씨 어떠유?,<function_MO>(timeframe=0, location="0")<end>
+P1145,지금 밖에 날씨 좀 알려주게유,<function_MO>(timeframe=0, location="0")<end>
+P1146,오늘 비 올까유?,<function_MO>(timeframe=0, location="0")<end>
+P1147,내일 날씨 어떨게유,<function_MO>(timeframe=1, location="0")<end>
+P1148,대전 현재 날씨 알려주허니,<function_MO>(timeframe=0, location="대전")<end>
+P1149,천안 오늘 날씨 어떤가유,<function_MO>(timeframe=0, location="천안")<end>
+P1150,청주 내일 날씨 궁금허유,<function_MO>(timeframe=1, location="청주")<end>
+P1151,충주 주말 날씨 어떨까유,<function_MO>(timeframe=2, location="충주")<end>
+P1152,현재 공기질 어떠유?,<function_IO>(timeframe=0, location="0")<end>
+P1153,지금 공기 상태 좀 알려주게유,<function_IO>(timeframe=0, location="0")<end>
+P1154,대전 공기질 어떤가유,<function_IO>(timeframe=0, location="대전")<end>
+P1155,천안 오늘 미세먼지 괜찮나유,<function_IO>(timeframe=0, location="천안")<end>
+P1156,청주 내일 공기질 좋을까유,<function_IO>(timeframe=1, location="청주")<end>
+P1157,충주 주말 대기질 어떨게유,<function_IO>(timeframe=2, location="충주")<end>
+P1158,오늘 하루 참 좋았지게,<function_MR>()<end>
+P1159,새로운 취미 시작해서 기분이 조으지게,<function_MR>()<end>
+P1160,친구랑 맛있는 거 먹어서 행복허지,<function_MR>()<end>
+P1161,요즘 운동하는 재미가 쏠쏠하지게,<function_MR>()<end>
+P1162,새로 배운 요리가 대박 맛나구만,<function_MR>()<end>
+P1163,현재 날씨 어떨감?,<function_MO>(timeframe=0, location="0")<end>
+P1164,지금 밖에 날씨 좀 알려주지게,<function_MO>(timeframe=0, location="0")<end>
+P1165,오늘 비 올까감?,<function_MO>(timeframe=0, location="0")<end>
+P1166,내일 날씨 어떨지게,<function_MO>(timeframe=1, location="0")<end>
+P1167,춘천 현재 날씨 알려주구만,<function_MO>(timeframe=0, location="춘천")<end>
+P1168,강릉 오늘 날씨 어떤감,<function_MO>(timeframe=0, location="강릉")<end>
+P1169,원주 내일 날씨 궁금하지게,<function_MO>(timeframe=1, location="원주")<end>
+P1170,속초 주말 날씨 어떨감,<function_MO>(timeframe=2, location="속초")<end>
+P1171,현재 공기질 어떨감?,<function_IO>(timeframe=0, location="0")<end>
+P1172,지금 공기 상태 좀 알려주지게,<function_IO>(timeframe=0, location="0")<end>
+P1173,춘천 공기질 어떤감,<function_IO>(timeframe=0, location="춘천")<end>
+P1174,강릉 오늘 미세먼지 괜찮을감,<function_IO>(timeframe=0, location="강릉")<end>
+P1175,원주 내일 공기질 좋을지게,<function_IO>(timeframe=1, location="원주")<end>
+P1176,속초 주말 대기질 어떨감,<function_IO>(timeframe=2, location="속초")<end>
+P1177,오늘 하루 참 좋았수다,<function_MR>()<end>
+P1178,새로운 취미 시작해서 기분이 조우꽈,<function_MR>()<end>
+P1179,친구랑 맛있는 거 먹어서 행복허우다,<function_MR>()<end>
+P1180,요즘 운동하는 재미가 쏠쏠허수다,<function_MR>()<end>
+P1181,새로 배운 요리가 대박 맛나쿠다,<function_MR>()<end>
+P1182,현재 날씨 어떠우꽈?,<function_MO>(timeframe=0, location="0")<end>
+P1183,지금 밖에 날씨 좀 알려주우다,<function_MO>(timeframe=0, location="0")<end>
+P1184,오늘 비 올쿠과?,<function_MO>(timeframe=0, location="0")<end>
+P1185,내일 날씨 어떨우꽈,<function_MO>(timeframe=1, location="0")<end>
+P1186,제주 현재 날씨 알려주우다,<function_MO>(timeframe=0, location="제주")<end>
+P1187,서귀포 오늘 날씨 어떠우꽈,<function_MO>(timeframe=0, location="서귀포")<end>
+P1188,제주 내일 날씨 궁금허수다,<function_MO>(timeframe=1, location="제주")<end>
+P1189,서귀포 주말 날씨 어떨쿠과,<function_MO>(timeframe=2, location="서귀포")<end>
+P1190,현재 공기질 어떠우꽈?,<function_IO>(timeframe=0, location="0")<end>
+P1191,지금 공기 상태 좀 알려주우다,<function_IO>(timeframe=0, location="0")<end>
+P1192,제주 공기질 어떠수다,<function_IO>(timeframe=0, location="제주")<end>
+P1193,서귀포 오늘 미세먼지 괜찮을쿠과,<function_IO>(timeframe=0, location="서귀포")<end>
+P1194,제주 내일 공기질 좋을우꽈,<function_IO>(timeframe=1, location="제주")<end>
+P1195,서귀포 주말 대기질 어떨수다,<function_IO>(timeframe=2, location="서귀포")<end>
+P1196,오늘 정말 감사한 일들이 많았다이가,<function_MR>()<end>
+P1197,주말에 가족들과 좋은 시간 보낼 예정이랑게,<function_MR>()<end>
+P1198,새로운 습관을 만들려고 노력하고 있어유,<function_MR>()<end>
+P1199,오늘 스트레스가 많았는데 그래도 버텨냈지게,<function_MR>()<end>
+P1200,드라마 정주행하느라 밤새웠수다,<function_MR>()<end>
+P1201,거실에서 공기청정 해줘,<function_FF>(position="거실")<end>
+P1202,침실 공기청정 시작해줄래요,<function_FF>(position="침실")<end>
+P1203,주방에서 즉시 공기청정 가동해봐,<function_FF>(position="주방")<end>
+P1204,화장실 공기청정 바로 켜줘,<function_FF>(position="화장실")<end>
+P1205,서재에서 공기청정기 동작시켜줘,<function_FF>(position="서재")<end>
+P1206,아이방 청정 모드 실행해주세요,<function_FF>(position="아이방")<end>
+P1207,안방에서 공기청정 기능 켜줄 수 있어,<function_FF>(position="안방")<end>
+P1208,베란다에서 공기 정화 시작해줘,<function_FF>(position="베란다")<end>
+P1209,다락방 공기청정 가동해줄래,<function_FF>(position="다락방")<end>
+P1210,지하실에서 청정 기능 실행해주세요,<function_FF>(position="지하실")<end>
+P1211,사무실에서 공기청정 해줘,<function_FF>(position="사무실")<end>
+P1212,회의실 공기청정 시작해줄래요,<function_FF>(position="회의실")<end>
+P1213,상담실에서 즉시 청정 모드 가동해봐,<function_FF>(position="상담실")<end>
+P1214,휴게실 공기청정 바로 켜줘,<function_FF>(position="휴게실")<end>
+P1215,창고에서 공기청정기 동작시켜줘,<function_FF>(position="창고")<end>
+P1216,로비 청정 모드 실행해주세요,<function_FF>(position="로비")<end>
+P1217,접수실에서 공기청정 기능 켜줄 수 있어,<function_FF>(position="접수실")<end>
+P1218,팀룸에서 공기 정화 시작해줘,<function_FF>(position="팀룸")<end>
+P1219,개인실 공기청정 가동해줄래,<function_FF>(position="개인실")<end>
+P1220,강의실에서 청정 기능 실행해주세요,<function_FF>(position="강의실")<end>
+P1221,교실에서 공기청정 해줘,<function_FF>(position="교실")<end>
+P1222,도서관 공기청정 시작해줄래요,<function_FF>(position="도서관")<end>
+P1223,컴퓨터실에서 즉시 청정 모드 가동해봐,<function_FF>(position="컴퓨터실")<end>
+P1224,실험실 공기청정 바로 켜줘,<function_FF>(position="실험실")<end>
+P1225,음악실에서 공기청정기 동작시켜줘,<function_FF>(position="음악실")<end>
+P1226,미술실 청정 모드 실행해주세요,<function_FF>(position="미술실")<end>
+P1227,체육관에서 공기청정 기능 켜줄 수 있어,<function_FF>(position="체육관")<end>
+P1228,식당에서 공기 정화 시작해줘,<function_FF>(position="식당")<end>
+P1229,병원 공기청정 가동해줄래,<function_FF>(position="병원")<end>
+P1230,카페에서 청정 기능 실행해주세요,<function_FF>(position="카페")<end>
+P1231,고정 공기청정 켜줘,<function_PG>()<end>
+P1232,청정 모드 가동해봐,<function_PG>()<end>
+P1233,공기청정 시작할게,<function_PG>()<end>
+P1234,청정기능 실행해줘요,<function_PG>()<end>
+P1235,공기 정화 모드 온,<function_PG>()<end>
+P1236,청정 기능 온해줘,<function_PG>()<end>
+P1237,공기 정화 모드 시작해,<function_PG>()<end>
+P1238,청정 시스템 가동해줘요,<function_PG>()<end>
+P1239,에어 클리너 켜줘,<function_PG>()<end>
+P1240,공기 필터링 시작할게,<function_PG>()<end>
+P1241,청정기 작동시켜줘,<function_PG>()<end>
+P1242,공기정화 기능 실행해줘요,<function_PG>()<end>
+P1243,청정 모드로 전환해줘,<function_PG>()<end>
+P1244,에어 퓨리파이어 켜줘,<function_PG>()<end>
+P1245,공기청정 동작 시작해줘,<function_PG>()<end>
+P1246,볼륨 1로 조정해줘,<function_ZV>(volume=1)<end>
+P1247,소리 크기 2단계로 맞춰줘,<function_ZV>(volume=2)<end>
+P1248,볼륨 3으로 설정할래,<function_ZV>(volume=3)<end>
+P1249,음량을 4로 높여줄 수 있어,<function_ZV>(volume=4)<end>
+P1250,소리 볼륨 최소로 낮춰줘,<function_ZV>(volume=1)<end>
+P1251,음량 1단계로 낮춰줘,<function_ZV>(volume=1)<end>
+P1252,소리 2로 중간 정도로 맞춰줘,<function_ZV>(volume=2)<end>
+P1253,볼륨 3단계로 올려줄래,<function_ZV>(volume=3)<end>
+P1254,음성 크기를 최대로 설정해줘,<function_ZV>(volume=4)<end>
+P1255,스피커 볼륨 조용하게 해줘,<function_ZV>(volume=1)<end>
+P1256,사운드 레벨 2로 조정해줘,<function_ZV>(volume=2)<end>
+P1257,오디오 볼륨 3으로 올려줘,<function_ZV>(volume=3)<end>
+P1258,음성 출력 최대로 해줘,<function_ZV>(volume=4)<end>
+P1259,소리 크기 적당히 맞춰줄래,<function_ZV>(volume=2)<end>
+P1260,볼륨 좀 크게 해줘,<function_ZV>(volume=4)<end>
+P1261,바람 세기 1단계로 약하게 해줘,<function_NK>(speed=1)<end>
+P1262,풍량을 2로 중간으로 맞춰줘,<function_NK>(speed=2)<end>
+P1263,바람 속도 3으로 강하게 설정해줘,<function_NK>(speed=3)<end>
+P1264,팬 속도를 4로 최대로 올려줄래,<function_NK>(speed=4)<end>
+P1265,선풍기 속도 약하게 1로 해줘,<function_NK>(speed=1)<end>
+P1266,에어 플로우 2단계로 맞춰줄래,<function_NK>(speed=2)<end>
+P1267,통풍 세기를 3으로 강하게 설정해줘,<function_NK>(speed=3)<end>
+P1268,바람 파워를 최강으로 올려줘,<function_NK>(speed=4)<end>
+P1269,팬 스피드 약하게 조절해줘,<function_NK>(speed=1)<end>
+P1270,바람 강도 보통으로 설정해줄래,<function_NK>(speed=2)<end>
+P1271,송풍 세기를 3단계로 올려줘,<function_NK>(speed=3)<end>
+P1272,에어 서큘레이션 최대로 해줘,<function_NK>(speed=4)<end>
+P1273,바람 속도 살짝 올려줄래,<function_NK>(speed=2)<end>
+P1274,팬 회전 속도 강하게 해줘,<function_NK>(speed=3)<end>
+P1275,풍속 조절해서 약하게 해줘,<function_NK>(speed=1)<end>
+P1276,상점에서 공기청정 해주시소,<function_FF>(position="상점")<end>
+P1277,공장 청정 모드 가동해주랑게,<function_FF>(position="공장")<end>
+P1278,스튜디오에서 공기청정 해주게유,<function_FF>(position="스튜디오")<end>
+P1279,연습실 청정 기능 켜주지게,<function_FF>(position="연습실")<end>
+P1280,방송실에서 공기청정 해주우다,<function_FF>(position="방송실")<end>
+P1281,고정 청정 켜주이소,<function_PG>()<end>
+P1282,공기 정화 시작해주잉게,<function_PG>()<end>
+P1283,청정 모드 가동해주허유,<function_PG>()<end>
+P1284,공기청정 실행해주지게,<function_PG>()<end>
+P1285,청정기 켜주우꽈,<function_PG>()<end>
+P1286,볼륨 1로 해주시소,<function_ZV>(volume=1)<end>
+P1287,소리 2단계로 맞춰주랑게,<function_ZV>(volume=2)<end>
+P1288,음량 3으로 올려주게유,<function_ZV>(volume=3)<end>
+P1289,볼륨 최대로 해주지게,<function_ZV>(volume=4)<end>
+P1290,소리 크기 적당히 해주우다,<function_ZV>(volume=2)<end>
+P1291,바람 약하게 해주이소,<function_NK>(speed=1)<end>
+P1292,풍량 2로 맞춰주잉게,<function_NK>(speed=2)<end>
+P1293,바람 세기 3으로 해주허유,<function_NK>(speed=3)<end>
+P1294,팬 속도 최대로 올려주지게,<function_NK>(speed=4)<end>
+P1295,바람 세게 불어주우꽈,<function_NK>(speed=4)<end>
+P1296,녹음실에서 공기청정 시작해주세요,<function_FF>(position="녹음실")<end>
+P1297,편집실 청정 모드 가동해줄래,<function_FF>(position="편집실")<end>
+P1298,탈의실에서 공기청정 해줘,<function_FF>(position="탈의실")<end>
+P1299,샤워실 공기청정 실행해주세요,<function_FF>(position="샤워실")<end>
+P1300,대기실에서 청정 기능 켜줄래,<function_FF>(position="대기실")<end>
+P1301,LED 밝기 1단계로 설정해줘,<function_WN>(brightness=1)<end>
+P1302,조명 밝기를 2로 조정해줄래,<function_WN>(brightness=2)<end>
+P1303,엘이디 3단계로 밝게 해줘,<function_WN>(brightness=3)<end>
+P1304,불빛 세기를 4로 최대로 올려줘,<function_WN>(brightness=4)<end>
+P1305,전등 밝기 1로 어둡게 해줘,<function_WN>(brightness=1)<end>
+P1306,라이트를 2단계로 조정해줄래,<function_WN>(brightness=2)<end>
+P1307,LED 조명 3으로 밝게 설정해줘,<function_WN>(brightness=3)<end>
+P1308,램프 밝기를 최고로 올려줘,<function_WN>(brightness=4)<end>
+P1309,조명 레벨 1로 낮춰줘,<function_WN>(brightness=1)<end>
+P1310,빛 강도 2로 맞춰줄래,<function_WN>(brightness=2)<end>
+P1311,엘이디 밝기 3단계로 올려줘,<function_WN>(brightness=3)<end>
+P1312,불빛 최대한 밝게 해줘,<function_WN>(brightness=4)<end>
+P1313,조명 세기 약하게 해줄래,<function_WN>(brightness=1)<end>
+P1314,LED 밝기 보통으로 설정해줘,<function_WN>(brightness=2)<end>
+P1315,라이트 밝기 3으로 올려줘,<function_WN>(brightness=3)<end>
+P1316,감지 민감도 높게 설정해줘,<function_QD>(type=1)<end>
+P1317,감도를 낮게 조정할래,<function_QD>(type=0)<end>
+P1318,센서 감지 수준 올려줘,<function_QD>(type=1)<end>
+P1319,감지 감도를 보통으로 맞춰줘,<function_QD>(type=0)<end>
+P1320,센서 감도 높게 올려줘,<function_QD>(type=1)<end>
+P1321,감지 레벨을 민감하게 설정해줄래,<function_QD>(type=1)<end>
+P1322,감응도를 낮게 조정해줘,<function_QD>(type=0)<end>
+P1323,디텍터 감도 보통으로 맞춰줘,<function_QD>(type=0)<end>
+P1324,감지 센서 민감도 올려줄래,<function_QD>(type=1)<end>
+P1325,반응 감도 약하게 설정해줘,<function_QD>(type=0)<end>
+P1326,센서 레벨 강하게 해줘,<function_QD>(type=1)<end>
+P1327,감도 조절해서 민감하게 해줄래,<function_QD>(type=1)<end>
+P1328,센싱 감도 낮춰줄 수 있어,<function_QD>(type=0)<end>
+P1329,감지 수준 높게 조정해줘,<function_QD>(type=1)<end>
+P1330,센서 감응도 보통으로 해줄래,<function_QD>(type=0)<end>
+P1331,충전하러 가줘,<function_KI>()<end>
+P1332,충전 위치로 이동해,<function_KI>()<end>
+P1333,배터리 충전하러 돌아가,<function_KI>()<end>
+P1334,충전소로 가서 충전해줘,<function_KI>()<end>
+P1335,전력 보충하러 가볼까,<function_KI>()<end>
+P1336,배터리 충전하러 가자,<function_KI>()<end>
+P1337,전력 보충 위치로 이동해,<function_KI>()<end>
+P1338,충전 스테이션으로 돌아가줘,<function_KI>()<end>
+P1339,파워 충전하러 가볼까,<function_KI>()<end>
+P1340,전기 보충하러 가자고,<function_KI>()<end>
+P1341,충전 도크로 이동해줘,<function_KI>()<end>
+P1342,배터리 리차지하러 가자,<function_KI>()<end>
+P1343,충전 베이스로 돌아가줄래,<function_KI>()<end>
+P1344,전력 충전하러 이동해,<function_KI>()<end>
+P1345,충전기로 가서 전력 보충해줘,<function_KI>()<end>
+P1346,전체 공간 청정 시작해줘,<function_EF>()<end>
+P1347,집 전체 공기청정 가동해봐,<function_EF>()<end>
+P1348,모든 구역 청정 모드 실행해줘,<function_EF>()<end>
+P1349,전 구역 공기청정 가동해줘,<function_EF>()<end>
+P1350,올 어라운드 청정 시작해봐,<function_EF>()<end>
+P1351,풀 스페이스 클리닝 모드 실행해줘,<function_EF>()<end>
+P1352,전체 영역 공기정화 시작해줘,<function_EF>()<end>
+P1353,모든 방 공기청정 가동해줄래,<function_EF>()<end>
+P1354,전 공간 청정 시스템 켜줘,<function_EF>()<end>
+P1355,집안 전체 공기 정화해줘,<function_EF>()<end>
+P1356,전체 구역 청정 기능 실행해줄래,<function_EF>()<end>
+P1357,모든 공간 공기청정 시작해줘,<function_EF>()<end>
+P1358,풀 하우스 청정 모드 가동해줘,<function_EF>()<end>
+P1359,전체 룸 공기정화 실행해줄래,<function_EF>()<end>
+P1360,올 스페이스 청정 시작해줘,<function_EF>()<end>
+P1361,방해 금지 모드 켜줘,<function_BS>(enable=True)<end>
+P1362,조용 모드 해제해줄래,<function_BS>(enable=False)<end>
+P1363,무음 모드로 전환해줘,<function_BS>(enable=True)<end>
+P1364,사일런트 모드 활성화해줘,<function_BS>(enable=True)<end>
+P1365,조용히 모드 해제해줄래,<function_BS>(enable=False)<end>
+P1366,무소음 설정으로 전환해줘,<function_BS>(enable=True)<end>
+P1367,방해금지 기능 꺼줘,<function_BS>(enable=False)<end>
+P1368,조용 모드 온해줄래,<function_BS>(enable=True)<end>
+P1369,사일런트 설정 해제해줘,<function_BS>(enable=False)<end>
+P1370,무음 기능 활성화해줄래,<function_BS>(enable=True)<end>
+P1371,공기질 이력 연동 켜줘,<function_BP>(enable=True)<end>
+P1372,데이터 연동 기능 비활성화해줘,<function_BP>(enable=False)<end>
+P1373,공기질 기록 연결 시작해줘,<function_BP>(enable=True)<end>
+P1374,데이터 히스토리 연동 활성화해줘,<function_BP>(enable=True)<end>
+P1375,공기질 기록 싱크 기능 꺼줘,<function_BP>(enable=False)<end>
+P1376,이력 연결 시스템 켜줄래요,<function_BP>(enable=True)<end>
+P1377,LED 1단계로 해주시소,<function_WN>(brightness=1)<end>
+P1378,조명 2로 맞춰주잉게,<function_WN>(brightness=2)<end>
+P1379,불빛 3으로 올려주게유,<function_WN>(brightness=3)<end>
+P1380,엘이디 최대로 해주지게,<function_WN>(brightness=4)<end>
+P1381,라이트 적당히 해주우다,<function_WN>(brightness=2)<end>
+P1382,감도 높게 해주이소,<function_QD>(type=1)<end>
+P1383,센서 레벨 낮춰주잉게,<function_QD>(type=0)<end>
+P1384,감지 민감도 올려주게유,<function_QD>(type=1)<end>
+P1385,감응도 보통으로 해주지게,<function_QD>(type=0)<end>
+P1386,센서 감도 높여주우꽈,<function_QD>(type=1)<end>
+P1387,충전하러 가보이소,<function_KI>()<end>
+P1388,전력 보충하러 가보랑게,<function_KI>()<end>
+P1389,배터리 충전하러 가게유,<function_KI>()<end>
+P1390,충전 위치로 가주지게,<function_KI>()<end>
+P1391,충전소로 가주우다,<function_KI>()<end>
+P1392,전체 청정 시작해주시소,<function_EF>()<end>
+P1393,모든 구역 청정해주잉게,<function_EF>()<end>
+P1394,집 전체 공기청정해주게유,<function_EF>()<end>
+P1395,전 공간 청정해주지게,<function_EF>()<end>
+P1396,올 스페이스 청정해주우꽈,<function_EF>()<end>
+P1397,방해금지 모드 켜주이소,<function_BS>(enable=True)<end>
+P1398,조용 모드 해제해주잉게,<function_BS>(enable=False)<end>
+P1399,무음 모드 온해주게유,<function_BS>(enable=True)<end>
+P1400,사일런트 모드 꺼주지게,<function_BS>(enable=False)<end>
+P1401,볼륨 2로 맞춰주고 내일 날씨 알려줘,<function_ZV>(volume=2);<function_MO>(timeframe=1, location="0")<end>
+P1402,청정 켜주고 월요일 서울 공기질 어떨까,<function_PG>();<function_IO>(timeframe=3, location="서울")<end>
+P1403,충전하러 가고 오늘 할 일이 많아,<function_KI>();<function_MR>()<end>
+P1404,LED 밝기 3으로 설정하고 주말 부산 날씨 어때,<function_WN>(brightness=3);<function_MO>(timeframe=2, location="부산")<end>
+P1405,바람 세기 4로 올리고 새로운 취미 생겼어,<function_NK>(speed=4);<function_MR>()<end>
+P1406,방해금지 모드 켜주고 화요일 제주 날씨 궁금해,<function_BS>(enable=True);<function_MO>(timeframe=4, location="제주")<end>
+P1407,거실 청정하고 수요일 광주 공기질 확인해줘,<function_FF>(position="거실");<function_IO>(timeframe=5, location="광주")<end>
+P1408,감지 민감도 높게 하고 목요일 대전 날씨 어떨까,<function_QD>(type=1);<function_MO>(timeframe=6, location="대전")<end>
+P1409,전체 청정 시작하고 금요일 인천 공기질 알려줘,<function_EF>();<function_IO>(timeframe=7, location="인천")<end>
+P1410,공기질 이력 연동 켜고 토요일 울산 날씨 보여줘,<function_BP>(enable=True);<function_MO>(timeframe=8, location="울산")<end>
+P1411,침실에서 청정 시작하고 오늘 기분이 좋아,<function_FF>(position="침실");<function_MR>()<end>
+P1412,볼륨 1로 낮추고 현재 공기질 어떤지 확인해줘,<function_ZV>(volume=1);<function_IO>(timeframe=0, location="0")<end>
+P1413,바람 약하게 하고 내일 도쿄 날씨 궁금해,<function_NK>(speed=1);<function_MO>(timeframe=1, location="도쿄")<end>
+P1414,조명 2단계로 올리고 주말 베이징 공기질 어떨까,<function_WN>(brightness=2);<function_IO>(timeframe=2, location="베이징")<end>
+P1415,청정 모드 켜고 월요일 상하이 날씨 알려줄래,<function_PG>();<function_MO>(timeframe=3, location="상하이")<end>
+P1416,사무실에서 공기청정하고 화요일 홍콩 공기질 확인해줘,<function_FF>(position="사무실");<function_IO>(timeframe=4, location="홍콩")<end>
+P1417,감도 낮게 설정하고 수요일 타이베이 날씨 어떨까,<function_QD>(type=0);<function_MO>(timeframe=5, location="타이베이")<end>
+P1418,충전 위치로 이동하고 새로운 계획이 있어,<function_KI>();<function_MR>()<end>
+P1419,볼륨 최대로 올리고 목요일 싱가포르 공기질 알려줘,<function_ZV>(volume=4);<function_IO>(timeframe=6, location="싱가포르")<end>
+P1420,전체 공간 청정하고 금요일 방콕 날씨 보여줘,<function_EF>();<function_MO>(timeframe=7, location="방콕")<end>
+P1421,주방에서 청정 가동하고 토요일 쿠알라룸푸르 공기질 어떨까,<function_FF>(position="주방");<function_IO>(timeframe=8, location="쿠알라룸푸르")<end>
+P1422,바람 3단계로 설정하고 오늘 정말 좋은 하루였어,<function_NK>(speed=3);<function_MR>()<end>
+P1423,조명 밝기 4로 올리고 현재 런던 날씨 궁금해,<function_WN>(brightness=4);<function_MO>(timeframe=0, location="런던")<end>
+P1424,조용 모드 해제하고 내일 파리 공기질 확인해줘,<function_BS>(enable=False);<function_IO>(timeframe=1, location="파리")<end>
+P1425,회의실에서 공기청정하고 주말 베를린 날씨 알려줘,<function_FF>(position="회의실");<function_MO>(timeframe=2, location="베를린")<end>
+P1426,감지 수준 올리고 월요일 로마 공기질 어떨까,<function_QD>(type=1);<function_IO>(timeframe=3, location="로마")<end>
+P1427,공기청정 실행하고 화요일 바르셀로나 날씨 보여줘,<function_PG>();<function_MO>(timeframe=4, location="바르셀로나")<end>
+P1428,데이터 연동 끄고 수요일 암스테르담 공기질 알려줘,<function_BP>(enable=False);<function_IO>(timeframe=5, location="암스테르담")<end>
+P1429,볼륨 조절하고 목요일 뉴욕 날씨 궁금해,<function_ZV>(volume=2);<function_MO>(timeframe=6, location="뉴욕")<end>
+P1430,서재에서 청정 모드 켜고 친구와 영화 보기로 했어,<function_FF>(position="서재");<function_MR>()<end>
+P1431,바람 세기 2로 맞추고 금요일 로스앤젤레스 공기질 어떨까,<function_NK>(speed=2);<function_IO>(timeframe=7, location="로스앤젤레스")<end>
+P1432,LED 1단계로 낮추고 토요일 토론토 날씨 알려줄래,<function_WN>(brightness=1);<function_MO>(timeframe=8, location="토론토")<end>
+P1433,전체 청정 가동하고 현재 밴쿠버 공기질 확인해줘,<function_EF>();<function_IO>(timeframe=0, location="밴쿠버")<end>
+P1434,충전하러 이동하고 내일 시드니 날씨 어떨까,<function_KI>();<function_MO>(timeframe=1, location="시드니")<end>
+P1435,아이방에서 공기청정하고 주말 멜버른 공기질 보여줘,<function_FF>(position="아이방");<function_IO>(timeframe=2, location="멜버른")<end>
+P1436,감도 보통으로 하고 월요일 두바이 날씨 궁금해,<function_QD>(type=0);<function_MO>(timeframe=3, location="두바이")<end>
+P1437,방해금지 모드 설정하고 화요일 모스크바 공기질 알려줘,<function_BS>(enable=True);<function_IO>(timeframe=4, location="모스크바")<end>
+P1438,볼륨 3으로 올리고 오늘 스트레스가 많았어,<function_ZV>(volume=3);<function_MR>()<end>
+P1439,화장실에서 청정 시작하고 수요일 창원 날씨 어떨까,<function_FF>(position="화장실");<function_MO>(timeframe=5, location="창원")<end>
+P1440,바람 최대로 올리고 목요일 성남 공기질 확인해줘,<function_NK>(speed=4);<function_IO>(timeframe=6, location="성남")<end>
+P1441,조명 3단계로 설정하고 금요일 고양 날씨 알려줄래,<function_WN>(brightness=3);<function_MO>(timeframe=7, location="고양")<end>
+P1442,공기청정 켜고 토요일 부천 공기질 어떨까,<function_PG>();<function_IO>(timeframe=8, location="부천")<end>
+P1443,전체 구역 청정하고 현재 안양 날씨 보여줘,<function_EF>();<function_MO>(timeframe=0, location="안양")<end>
+P1444,이력 연동 활성화하고 내일 의정부 공기질 궁금해,<function_BP>(enable=True);<function_IO>(timeframe=1, location="의정부")<end>
+P1445,안방에서 청정 가동하고 주말에 새로운 드라마 봐야지,<function_FF>(position="안방");<function_MR>()<end>
+P1446,볼륨 1로 해주시소 그리고 내일 날씨 어찌 되노,<function_ZV>(volume=1);<function_MO>(timeframe=1, location="0")<end>
+P1447,청정 켜주잉게 그리고 월요일 광주 공기질 어떨랑게,<function_PG>();<function_IO>(timeframe=3, location="광주")<end>
+P1448,바람 세기 올려주게유 그리고 화요일 대전 날씨 어떨까유,<function_NK>(speed=3);<function_MO>(timeframe=4, location="대전")<end>
+P1449,LED 밝게 해주지게 그리고 수요일 춘천 공기질 어떨감,<function_WN>(brightness=4);<function_IO>(timeframe=5, location="춘천")<end>
+P1450,전체 청정해주우다 그리고 목요일 제주 날씨 어떠우꽈,<function_EF>();<function_MO>(timeframe=6, location="제주")<end>
+P1451,베란다에서 청정 실행하고 금요일 포항 공기질 알려줘,<function_FF>(position="베란다");<function_IO>(timeframe=7, location="포항")<end>
+P1452,감지 민감도 조정하고 토요일 구미 날씨 확인해줘,<function_QD>(type=1);<function_MO>(timeframe=8, location="구미")<end>
+P1453,충전 위치로 가고 현재 경주 공기질 어떨까,<function_KI>();<function_IO>(timeframe=0, location="경주")<end>
+P1454,무음 모드 해제하고 내일 안동 날씨 궁금해,<function_BS>(enable=False);<function_MO>(timeframe=1, location="안동")<end>
+P1455,다락방에서 공기청정하고 주말 영주 공기질 보여줘,<function_FF>(position="다락방");<function_IO>(timeframe=2, location="영주")<end>
+P1456,볼륨 2단계로 하고 월요일 목포 날씨 알려줄래,<function_ZV>(volume=2);<function_MO>(timeframe=3, location="목포")<end>
+P1457,바람 약하게 설정하고 화요일 순천 공기질 어떨까,<function_NK>(speed=1);<function_MO>(timeframe=4, location="순천")<end>
+P1458,조명 밝기 2로 맞추고 수요일 여수 날씨 확인해줘,<function_WN>(brightness=2);<function_IO>(timeframe=5, location="여수")<end>
+P1459,공기청정 시작하고 목요일 나주 공기질 알려줄래,<function_PG>();<function_IO>(timeframe=6, location="나주")<end>
+P1460,지하실에서 청정 가동하고 오늘 정말 바쁜 하루였어,<function_FF>(position="지하실");<function_MR>()<end>
+P1461,전체 공간 정화하고 금요일 아산 날씨 어떨까,<function_EF>();<function_MO>(timeframe=7, location="아산")<end>
+P1462,데이터 연동 시작하고 토요일 서산 공기질 궁금해,<function_BP>(enable=True);<function_IO>(timeframe=8, location="서산")<end>
+P1463,감도 낮게 조정하고 현재 김해 날씨 보여줘,<function_QD>(type=0);<function_MO>(timeframe=0, location="김해")<end>
+P1464,볼륨 최대로 설정하고 내일 양산 공기질 어떨까,<function_ZV>(volume=4);<function_IO>(timeframe=1, location="양산")<end>
+P1465,상담실에서 공기청정하고 주말 진주 날씨 알려줄래,<function_FF>(position="상담실");<function_MO>(timeframe=2, location="진주")<end>
+P1466,바람 세기 3으로 하고 월요일 통영 공기질 확인해줘,<function_NK>(speed=3);<function_IO>(timeframe=3, location="통영")<end>
+P1467,조명 1단계로 낮추고 화요일 원주 날씨 어떨까,<function_WN>(brightness=1);<function_MO>(timeframe=4, location="원주")<end>
+P1468,방해금지 모드 켜고 수요일 속초 공기질 궁금해,<function_BS>(enable=True);<function_IO>(timeframe=5, location="속초")<end>
+P1469,충전하러 이동하고 목요일 삼척 날씨 알려줄래,<function_KI>();<function_MO>(timeframe=6, location="삼척")<end>
+P1470,휴게실에서 청정 실행하고 금요일 서귀포 공기질 어떨까,<function_FF>(position="휴게실");<function_IO>(timeframe=7, location="서귀포")<end>
+P1471,전체 청정 가동하고 새로운 프로젝트 시작했어,<function_EF>();<function_MR>()<end>
+P1472,감지 수준 높이고 토요일 하노이 날씨 보여줘,<function_QD>(type=1);<function_MO>(timeframe=8, location="하노이")<end>
+P1473,볼륨 조정하고 현재 마닐라 공기질 확인해줘,<function_ZV>(volume=3);<function_IO>(timeframe=0, location="마닐라")<end>
+P1474,창고에서 공기청정하고 내일 자카르타 날씨 어떨까,<function_FF>(position="창고");<function_MO>(timeframe=1, location="자카르타")<end>
+P1475,바람 2단계로 맞추고 주말에 친구들과 만날 예정이야,<function_NK>(speed=2);<function_MR>()<end>
+P1476,조명 밝기 최대로 하고 월요일 오사카 공기질 궁금해,<function_WN>(brightness=4);<function_IO>(timeframe=3, location="오사카")<end>
+P1477,공기청정 모드 켜고 화요일 요코하마 날씨 알려줄래,<function_PG>();<function_MO>(timeframe=4, location="요코하마")<end>
+P1478,이력 연동 해제하고 수요일 교토 공기질 어떨까,<function_BP>(enable=False);<function_IO>(timeframe=5, location="교토")<end>
+P1479,로비에서 청정 시작하고 목요일 고베 날씨 확인해줘,<function_FF>(position="로비");<function_MO>(timeframe=6, location="고베")<end>
+P1480,사일런트 모드 설정하고 금요일 후쿠오카 공기질 알려줄래,<function_BS>(enable=True);<function_IO>(timeframe=7, location="후쿠오카")<end>
+P1481,감도 민감하게 하고 토요일 삿포로 날씨 어떨까,<function_QD>(type=1);<function_MO>(timeframe=8, location="삿포로")<end>
+P1482,충전 베이스로 가고 현재 센다이 공기질 보여줘,<function_KI>();<function_IO>(timeframe=0, location="센다이")<end>
+P1483,접수실에서 공기청정하고 내일 니가타 날씨 궁금해,<function_FF>(position="접수실");<function_MO>(timeframe=1, location="니가타")<end>
+P1484,볼륨 1로 낮추고 주말 가나자와 공기질 알려줄래,<function_ZV>(volume=1);<function_IO>(timeframe=2, location="가나자와")<end>
+P1485,전체 구역 정화하고 월요일 히로시마 날씨 어떨까,<function_EF>();<function_MO>(timeframe=3, location="히로시마")<end>
+P1486,바람 최대 세기로 하고 화요일 나고야 공기질 확인해줘,<function_NK>(speed=4);<function_IO>(timeframe=4, location="나고야")<end>
+P1487,조명 3단계로 올리고 수요일 시즈오카 날씨 알려줄래,<function_WN>(brightness=3);<function_MO>(timeframe=5, location="시즈오카")<end>
+P1488,데이터 싱크 켜고 목요일 니이가타 공기질 어떨까,<function_BP>(enable=True);<function_IO>(timeframe=6, location="니이가타")<end>
+P1489,팀룸에서 청정 가동하고 금요일 마츠야마 날씨 궁금해,<function_FF>(position="팀룸");<function_MO>(timeframe=7, location="마츠야마")<end>
+P1490,조용 모드 해제하고 토요일 가고시마 공기질 보여줘,<function_BS>(enable=False);<function_IO>(timeframe=8, location="가고시마")<end>
+P1491,감지 레벨 보통으로 하고 현재 오키나와 날씨 어떨까,<function_QD>(type=0);<function_MO>(timeframe=0, location="오키나와")<end>
+P1492,볼륨 2로 설정하고 내일 타카마츠 공기질 알려줄래,<function_ZV>(volume=2);<function_IO>(timeframe=1, location="타카마츠")<end>
+P1493,개인실에서 공기청정하고 주말 아오모리 날씨 확인해줘,<function_FF>(position="개인실");<function_MO>(timeframe=2, location="아오모리")<end>
+P1494,공기청정 실행하고 오늘 정말 감사한 일들이 많았어,<function_PG>();<function_MR>()<end>
+P1495,전력 충전하러 가고 월요일 모리오카 공기질 어떨까,<function_KI>();<function_IO>(timeframe=3, location="모리오카")<end>
+P1496,바람 1단계로 약하게 하고 화요일 아키타 날씨 궁금해,<function_NK>(speed=1);<function_MO>(timeframe=4, location="아키타")<end>
+P1497,조명 2로 조정하고 수요일 야마가타 공기질 알려줄래,<function_WN>(brightness=2);<function_IO>(timeframe=5, location="야마가타")<end>
+P1498,전체 청정 시작하고 목요일 후쿠시마 날씨 어떨까,<function_EF>();<function_MO>(timeframe=6, location="후쿠시마")<end>
+P1499,방해금지 활성화하고 금요일 미토 공기질 확인해줘,<function_BS>(enable=True);<function_IO>(timeframe=7, location="미토")<end>
+P1500,강의실에서 청정 모드 켜고 새로운 습관을 만들어보려고 해,<function_FF>(position="강의실");<function_MR>()<end>
+P1501,교실에서 청정하면서 토요일 우츠노미야 날씨도 알려줄래,<function_FF>(position="교실");<function_MO>(timeframe=8, location="우츠노미야")<end>
+P1502,감도 높게 조정하면서 현재 마에바시 공기질 확인해줘,<function_QD>(type=1);<function_IO>(timeframe=0, location="마에바시")<end>
+P1503,볼륨 3단계로 올리면서 내일 사이타마 날씨 어떨까,<function_ZV>(volume=3);<function_MO>(timeframe=1, location="사이타마")<end>
+P1504,데이터 연동 끄면서 주말 치바 공기질 궁금해,<function_BP>(enable=False);<function_IO>(timeframe=2, location="치바")<end>
+P1505,도서관에서 공기청정하면서 월요일 츠쿠바 날씨 알려줄래,<function_FF>(position="도서관");<function_MO>(timeframe=3, location="츠쿠바")<end>
+P1506,바람 세기 4로 올리면서 화요일 스지 공기질 어떨까,<function_NK>(speed=4);<function_IO>(timeframe=4, location="스지")<end>
+P1507,조명 1단계로 낮추면서 수요일 요코스카 날씨 확인해줘,<function_WN>(brightness=1);<function_MO>(timeframe=5, location="요코스카")<end>
+P1508,전체 청정 가동하면서 목요일 후지사와 공기질 궁금해,<function_EF>();<function_IO>(timeframe=6, location="후지사와")<end>
+P1509,충전하러 가면서 금요일 카와사키 날씨 알려줄래,<function_KI>();<function_MO>(timeframe=7, location="카와사키")<end>
+P1510,무음 모드 켜면서 토요일 사가미하라 공기질 어떨까,<function_BS>(enable=True);<function_IO>(timeframe=8, location="사가미하라")<end>
+P1511,컴퓨터실에서 청정하면서 현재 오다와라 날씨 보여줘,<function_FF>(position="컴퓨터실");<function_MO>(timeframe=0, location="오다와라")<end>
+P1512,감지 민감도 낮추면서 내일 히라츠카 공기질 확인해줘,<function_QD>(type=0);<function_IO>(timeframe=1, location="히라츠카")<end>
+P1513,볼륨 2로 조정하면서 주말 아츠기 날씨 어떨까,<function_ZV>(volume=2);<function_MO>(timeframe=2, location="아츠기")<end>
+P1514,공기청정 시작하면서 월요일 야마토 공기질 궁금해,<function_PG>();<function_IO>(timeframe=3, location="야마토")<end>
+P1515,이력 연동 켜면서 화요일 자마 날씨 알려줄래,<function_BP>(enable=True);<function_MO>(timeframe=4, location="자마")<end>
+P1516,실험실에서 공기청정하면서 수요일 에비나 공기질 어떨까,<function_FF>(position="실험실");<function_IO>(timeframe=5, location="에비나")<end>
+P1517,바람 1단계로 낮추면서 목요일 아야세 날씨 확인해줘,<function_NK>(speed=1);<function_MO>(timeframe=6, location="아야세")<end>
+P1518,조명 4단계로 올리면서 금요일 이세하라 공기질 궁금해,<function_WN>(brightness=4);<function_IO>(timeframe=7, location="이세하라")<end>
+P1519,전체 구역 청정하면서 토요일 코다이라 날씨 알려줄래,<function_EF>();<function_MO>(timeframe=8, location="코다이라")<end>
+P1520,충전 위치로 이동하면서 현재 히노 공기질 어떨까,<function_KI>();<function_IO>(timeframe=0, location="히노")<end>
+P1521,음악실에서 청정하면서 내일 히가시무라야마 날씨 보여줘,<function_FF>(position="음악실");<function_MO>(timeframe=1, location="히가시무라야마")<end>
+P1522,사일런트 모드 해제하면서 주말 니시토쿄 공기질 확인해줘,<function_BS>(enable=False);<function_IO>(timeframe=2, location="니시토쿄")<end>
+P1523,감도 보통으로 하면서 월요일 키요세 날씨 어떨까,<function_QD>(type=0);<function_MO>(timeframe=3, location="키요세")<end>
+P1524,볼륨 최대로 올리면서 화요일 히가시야마토 공기질 궁금해,<function_ZV>(volume=4);<function_IO>(timeframe=4, location="히가시야마토")<end>
+P1525,미술실에서 공기청정하면서 수요일 무사시무라야마 날씨 알려줄래,<function_FF>(position="미술실");<function_MO>(timeframe=5, location="무사시무라야마")<end>
+P1526,바람 3단계로 설정하면서 목요일 타마 공기질 어떨까,<function_NK>(speed=3);<function_IO>(timeframe=6, location="타마")<end>
+P1527,조명 2로 맞추면서 금요일 이나기 날씨 확인해줘,<function_WN>(brightness=2);<function_MO>(timeframe=7, location="이나기")<end>
+P1528,공기청정 모드 켜면서 토요일 하무라 공기질 궁금해,<function_PG>();<function_IO>(timeframe=8, location="하무라")<end>
+P1529,데이터 싱크 끄면서 현재 아키시마 날씨 알려줄래,<function_BP>(enable=False);<function_MO>(timeframe=0, location="아키시마")<end>
+P1530,체육관에서 청정하면서 내일 후추 공기질 어떨까,<function_FF>(position="체육관");<function_IO>(timeframe=1, location="후추")<end>
+P1531,전체 공간 정화하면서 주말 초후 날씨 보여줘,<function_EF>();<function_MO>(timeframe=2, location="초후")<end>
+P1532,충전하러 가면서 월요일 코가네이 공기질 확인해줘,<function_KI>();<function_IO>(timeframe=3, location="코가네이")<end>
+P1533,방해금지 활성화하면서 화요일 코쿠분지 날씨 어떨까,<function_BS>(enable=True);<function_MO>(timeframe=4, location="코쿠분지")<end>
+P1534,식당에서 공기청정하면서 수요일 코마에 공기질 궁금해,<function_FF>(position="식당");<function_IO>(timeframe=5, location="코마에")<end>
+P1535,감지 수준 올리면서 목요일 미타카 날씨 알려줄래,<function_QD>(type=1);<function_MO>(timeframe=6, location="미타카")<end>
+P1536,볼륨 1로 낮추면서 금요일 무사시노 공기질 어떨까,<function_ZV>(volume=1);<function_IO>(timeframe=7, location="무사시노")<end>
+P1537,바람 2단계로 하면서 토요일 스기나미 날씨 확인해줘,<function_NK>(speed=2);<function_MO>(timeframe=8, location="스기나미")<end>
+P1538,조명 3으로 올리면서 현재 네리마 공기질 궁금해,<function_WN>(brightness=3);<function_IO>(timeframe=0, location="네리마")<end>
+P1539,병원에서 청정하면서 내일 이타바시 날씨 알려줄래,<function_FF>(position="병원");<function_MO>(timeframe=1, location="이타바시")<end>
+P1540,이력 연동 해제하면서 주말 키타 공기질 어떨까,<function_BP>(enable=False);<function_IO>(timeframe=2, location="키타")<end>
+P1541,전체 청정 실행하면서 월요일 아다치 날씨 보여줘,<function_EF>();<function_MO>(timeframe=3, location="아다치")<end>
+P1542,충전 베이스로 이동하면서 화요일 카츠시카 공기질 확인해줘,<function_KI>();<function_IO>(timeframe=4, location="카츠시카")<end>
+P1543,조용 모드 설정하면서 수요일 에도가와 날씨 어떨까,<function_BS>(enable=True);<function_MO>(timeframe=5, location="에도가와")<end>
+P1544,카페에서 공기청정하면서 목요일 코토 공기질 궁금해,<function_FF>(position="카페");<function_IO>(timeframe=6, location="코토")<end>
+P1545,감도 민감하게 하면서 금요일 스미다 날씨 알려줄래,<function_QD>(type=1);<function_MO>(timeframe=7, location="스미다")<end>
+P1546,볼륨 3으로 설정하면서 토요일 타이토 공기질 어떨까,<function_ZV>(volume=3);<function_IO>(timeframe=8, location="타이토")<end>
+P1547,바람 최대로 올리면서 현재 아라카와 날씨 확인해줘,<function_NK>(speed=4);<function_MO>(timeframe=0, location="아라카와")<end>
+P1548,조명 1단계로 하면서 내일 분쿄 공기질 궁금해,<function_WN>(brightness=1);<function_IO>(timeframe=1, location="분쿄")<end>
+P1549,공기청정 가동하면서 주말 토시마 날씨 알려줄래,<function_PG>();<function_MO>(timeframe=2, location="토시마")<end>
+P1550,데이터 연동 켜면서 월요일 신주쿠 공기질 어떨까,<function_BP>(enable=True);<function_IO>(timeframe=3, location="신주쿠")<end>
+P1551,볼륨 2단계로 올리고 거실에서 청정 시작하면서 내일 날씨도 알려줄래,<function_ZV>(volume=2);<function_FF>(position="거실");<function_MO>(timeframe=1, location="0")<end>
+P1552,청정 모드 가동하고 바람 세기 3으로 설정하면서 주말 서울 공기질도 확인해줘,<function_PG>();<function_NK>(speed=3);<function_IO>(timeframe=2, location="서울")<end>
+P1553,LED 밝기 4로 올리고 침실에서 청정하면서 월요일 부산 날씨도 궁금해,<function_WN>(brightness=4);<function_FF>(position="침실");<function_MO>(timeframe=3, location="부산")<end>
+P1554,감지 민감도 높게 하고 충전하러 가면서 오늘 기분이 정말 좋아,<function_QD>(type=1);<function_KI>();<function_MR>()<end>
+P1555,방해금지 모드 켜고 전체 청정 시작하면서 화요일 대구 공기질 어떨까,<function_BS>(enable=True);<function_EF>();<function_IO>(timeframe=4, location="대구")<end>
+P1556,볼륨 1로 낮추고 주방에서 청정하면서 수요일 인천 날씨도 알려줄래,<function_ZV>(volume=1);<function_FF>(position="주방");<function_MO>(timeframe=5, location="인천")<end>
+P1557,공기청정 실행하고 바람 2단계로 맞추면서 목요일 광주 공기질도 확인해줘,<function_PG>();<function_NK>(speed=2);<function_IO>(timeframe=6, location="광주")<end>
+P1558,조명 3단계로 설정하고 서재에서 청정하면서 금요일 대전 날씨도 궁금해,<function_WN>(brightness=3);<function_FF>(position="서재");<function_MO>(timeframe=7, location="대전")<end>
+P1559,감도 낮게 조정하고 데이터 연동 켜면서 토요일 울산 공기질 어떨까,<function_QD>(type=0);<function_BP>(enable=True);<function_IO>(timeframe=8, location="울산")<end>
+P1560,충전 위치로 이동하고 볼륨 최대로 올리면서 현재 수원 날씨도 알려줄래,<function_KI>();<function_ZV>(volume=4);<function_MO>(timeframe=0, location="수원")<end>
+P1561,전체 공간 청정하고 조용 모드 해제하면서 내일 창원 공기질도 확인해줘,<function_EF>();<function_BS>(enable=False);<function_IO>(timeframe=1, location="창원")<end>
+P1562,아이방에서 청정하고 바람 1단계로 약하게 하면서 주말 성남 날씨도 궁금해,<function_FF>(position="아이방");<function_NK>(speed=1);<function_MO>(timeframe=2, location="성남")<end>
+P1563,LED 2단계로 설정하고 감지 수준 올리면서 월요일 고양 공기질 어떨까,<function_WN>(brightness=2);<function_QD>(type=1);<function_IO>(timeframe=3, location="고양")<end>
+P1564,볼륨 3으로 조정하고 공기청정 가동하면서 화요일 부천 날씨도 알려줄래,<function_ZV>(volume=3);<function_PG>();<function_MO>(timeframe=4, location="부천")<end>
+P1565,안방에서 청정하고 이력 연동 끄면서 수요일 안양 공기질도 확인해줘,<function_FF>(position="안방");<function_BP>(enable=False);<function_IO>(timeframe=5, location="안양")<end>
+P1566,바람 4단계로 최대로 하고 충전하러 가면서 목요일 의정부 날씨도 궁금해,<function_NK>(speed=4);<function_KI>();<function_MO>(timeframe=6, location="의정부")<end>
+P1567,조명 1로 어둡게 하고 방해금지 모드 켜면서 금요일 평택 공기질 어떨까,<function_WN>(brightness=1);<function_BS>(enable=True);<function_IO>(timeframe=7, location="평택")<end>
+P1568,전체 청정 시작하고 감도 보통으로 하면서 토요일 시흥 날씨도 알려줄래,<function_EF>();<function_QD>(type=0);<function_MO>(timeframe=8, location="시흥")<end>
+P1569,베란다에서 청정하고 볼륨 2로 맞추면서 현재 김포 공기질도 확인해줘,<function_FF>(position="베란다");<function_ZV>(volume=2);<function_IO>(timeframe=0, location="김포")<end>
+P1570,공기청정 모드 켜고 바람 3단계로 하면서 내일 하남 날씨도 궁금해,<function_PG>();<function_NK>(speed=3);<function_MO>(timeframe=1, location="하남")<end>
+P1571,LED 최대 밝기로 하고 다락방에서 청정하면서 주말 오산 공기질 어떨까,<function_WN>(brightness=4);<function_FF>(position="다락방");<function_IO>(timeframe=2, location="오산")<end>
+P1572,감지 민감도 높이고 데이터 연동 켜면서 월요일 이천 날씨도 알려줄래,<function_QD>(type=1);<function_BP>(enable=True);<function_MO>(timeframe=3, location="이천")<end>
+P1573,충전 베이스로 이동하고 조용 모드 설정하면서 화요일 안성 공기질도 확인해줘,<function_KI>();<function_BS>(enable=True);<function_IO>(timeframe=4, location="안성")<end>
+P1574,볼륨 1로 조용히 하고 지하실에서 청정하면서 수요일 김해 날씨도 궁금해,<function_ZV>(volume=1);<function_FF>(position="지하실");<function_MO>(timeframe=5, location="김해")<end>
+P1575,전체 구역 청정하고 바람 2로 맞추면서 목요일 양산 공기질 어떨까,<function_EF>();<function_NK>(speed=2);<function_IO>(timeframe=6, location="양산")<end>
+P1576,조명 3으로 밝게 하고 감도 낮게 조정하면서 금요일 진주 날씨도 알려줄래,<function_WN>(brightness=3);<function_QD>(type=0);<function_MO>(timeframe=7, location="진주")<end>
+P1577,사무실에서 청정하고 이력 연동 해제하면서 토요일 통영 공기질도 확인해줘,<function_FF>(position="사무실");<function_BP>(enable=False);<function_IO>(timeframe=8, location="통영")<end>
+P1578,볼륨 4로 크게 하고 충전하러 가면서 현재 거제 날씨도 궁금해,<function_ZV>(volume=4);<function_KI>();<function_MO>(timeframe=0, location="거제")<end>
+P1579,공기청정 가동하고 방해금지 해제하면서 내일 밀양 공기질 어떨까,<function_PG>();<function_BS>(enable=False);<function_IO>(timeframe=1, location="밀양")<end>
+P1580,바람 1단계로 약하게 하고 회의실에서 청정하면서 주말 사천 날씨도 알려줄래,<function_NK>(speed=1);<function_FF>(position="회의실");<function_MO>(timeframe=2, location="사천")<end>
+P1581,LED 2로 적당히 하고 감지 수준 올리면서 월요일 포항 공기질도 확인해줘,<function_WN>(brightness=2);<function_QD>(type=1);<function_IO>(timeframe=3, location="포항")<end>
+P1582,전체 청정 실행하고 데이터 싱크 켜면서 화요일 경주 날씨도 궁금해,<function_EF>();<function_BP>(enable=True);<function_MO>(timeframe=4, location="경주")<end>
+P1583,볼륨 3으로 올리고 상담실에서 청정하면서 수요일 안동 공기질 어떨까,<function_ZV>(volume=3);<function_FF>(position="상담실");<function_IO>(timeframe=5, location="안동")<end>
+P1584,바람 4로 최대로 하고 조용 모드 켜면서 목요일 구미 날씨도 알려줄래,<function_NK>(speed=4);<function_BS>(enable=True);<function_MO>(timeframe=6, location="구미")<end>
+P1585,조명 1로 어둡게 하고 충전 위치로 가면서 금요일 영주 공기질도 확인해줘,<function_WN>(brightness=1);<function_KI>();<function_IO>(timeframe=7, location="영주")<end>
+P1586,휴게실에서 청정하고 감도 보통으로 하면서 토요일 상주 날씨도 궁금해,<function_FF>(position="휴게실");<function_QD>(type=0);<function_MO>(timeframe=8, location="상주")<end>
+P1587,공기청정 시작하고 이력 연동 끄면서 현재 문경 공기질 어떨까,<function_PG>();<function_BP>(enable=False);<function_IO>(timeframe=0, location="문경")<end>
+P1588,볼륨 2로 맞추고 바람 3으로 하면서 내일 경산 날씨도 알려줄래,<function_ZV>(volume=2);<function_NK>(speed=3);<function_MO>(timeframe=1, location="경산")<end>
+P1589,LED 4단계로 최대 밝기로 하고 창고에서 청정하면서 주말 칠곡 공기질도 확인해줘,<function_WN>(brightness=4);<function_FF>(position="창고");<function_IO>(timeframe=2, location="칠곡")<end>
+P1590,전체 공간 정화하고 방해금지 해제하면서 월요일 예천 날씨도 궁금해,<function_EF>();<function_BS>(enable=False);<function_MO>(timeframe=3, location="예천")<end>
+P1591,감지 민감도 올리고 충전하러 가면서 화요일 봉화 공기질 어떨까,<function_QD>(type=1);<function_KI>();<function_IO>(timeframe=4, location="봉화")<end>
+P1592,볼륨 1로 조용히 하고 로비에서 청정하면서 수요일 울진 날씨도 알려줄래,<function_ZV>(volume=1);<function_FF>(position="로비");<function_MO>(timeframe=5, location="울진")<end>
+P1593,바람 2단계로 설정하고 데이터 연동 켜면서 목요일 청송 공기질도 확인해줘,<function_NK>(speed=2);<function_BP>(enable=True);<function_IO>(timeframe=6, location="청송")<end>
+P1594,조명 3으로 밝게 하고 조용 모드 설정하면서 금요일 영덕 날씨도 궁금해,<function_WN>(brightness=3);<function_BS>(enable=True);<function_MO>(timeframe=7, location="영덕")<end>
+P1595,공기청정 모드 켜고 감도 낮게 조정하면서 토요일 영양 공기질 어떨까,<function_PG>();<function_QD>(type=0);<function_IO>(timeframe=8, location="영양")<end>
+P1596,접수실에서 청정하고 바람 4로 최대로 하면서 현재 성주 날씨도 알려줄래,<function_FF>(position="접수실");<function_NK>(speed=4);<function_MO>(timeframe=0, location="성주")<end>
+P1597,볼륨 4로 크게 하고 충전 베이스로 이동하면서 내일 고령 공기질도 확인해줘,<function_ZV>(volume=4);<function_KI>();<function_IO>(timeframe=1, location="고령")<end>
+P1598,LED 2단계로 하고 이력 연동 해제하면서 주말 청도 날씨도 궁금해,<function_WN>(brightness=2);<function_BP>(enable=False);<function_MO>(timeframe=2, location="청도")<end>
+P1599,전체 청정 가동하고 방해금지 모드 켜면서 월요일 군위 공기질 어떨까,<function_EF>();<function_BS>(enable=True);<function_IO>(timeframe=3, location
+P1601,개인실에서 청정하고 볼륨 3으로 올리면서 수요일 화순 공기질도 확인해줘,<function_FF>(position="개인실");<function_ZV>(volume=3);<function_IO>(timeframe=5, location="화순")<end>
+P1602,바람 1단계로 약하게 하고 데이터 연동 켜면서 목요일 담양 날씨도 궁금해,<function_NK>(speed=1);<function_BP>(enable=True);<function_MO>(timeframe=6, location="담양")<end>
+P1603,LED 4로 최대 밝기로 하고 충전하러 가면서 금요일 곡성 공기질 어떨까,<function_WN>(brightness=4);<function_KI>();<function_IO>(timeframe=7, location="곡성")<end>
+P1604,공기청정 실행하고 조용 모드 해제하면서 토요일 구례 날씨도 알려줄래,<function_PG>();<function_BS>(enable=False);<function_MO>(timeframe=8, location="구례")<end>
+P1605,강의실에서 청정하고 감도 보통으로 하면서 현재 고흥 공기질도 확인해줘,<function_FF>(position="강의실");<function_QD>(type=0);<function_IO>(timeframe=0, location="고흥")<end>
+P1606,볼륨 2로 맞추고 바람 4로 최대로 하면서 내일 보성 날씨도 궁금해,<function_ZV>(volume=2);<function_NK>(speed=4);<function_MO>(timeframe=1, location="보성")<end>
+P1607,전체 청정 가동하고 이력 연동 끄면서 주말 장흥 공기질 어떨까,<function_EF>();<function_BP>(enable=False);<function_IO>(timeframe=2, location="장흥")<end>
+P1608,조명 1로 어둡게 하고 교실에서 청정하면서 월요일 강진 날씨도 알려줄래,<function_WN>(brightness=1);<function_FF>(position="교실");<function_MO>(timeframe=3, location="강진")<end>
+P1609,감지 민감도 올리고 방해금지 모드 켜면서 화요일 해남 공기질도 확인해줘,<function_QD>(type=1);<function_BS>(enable=True);<function_IO>(timeframe=4, location="해남")<end>
+P1610,충전 위치로 이동하고 볼륨 1로 조용히 하면서 수요일 영암 날씨도 궁금해,<function_KI>();<function_ZV>(volume=1);<function_MO>(timeframe=5, location="영암")<end>
+P1611,도서관에서 청정하고 바람 2단계로 맞추면서 목요일 무안 공기질 어떨까,<function_FF>(position="도서관");<function_NK>(speed=2);<function_IO>(timeframe=6, location="무안")<end>
+P1612,LED 3으로 밝게 하고 데이터 싱크 켜면서 금요일 함평 날씨도 알려줄래,<function_WN>(brightness=3);<function_BP>(enable=True);<function_MO>(timeframe=7, location="함평")<end>
+P1613,공기청정 모드 켜고 조용 모드 설정하면서 토요일 영광 공기질도 확인해줘,<function_PG>();<function_BS>(enable=True);<function_IO>(timeframe=8, location="영광")<end>
+P1614,컴퓨터실에서 청정하고 감도 낮게 조정하면서 현재 장성 날씨도 궁금해,<function_FF>(position="컴퓨터실");<function_QD>(type=0);<function_MO>(timeframe=0, location="장성")<end>
+P1615,전체 구역 청정하고 볼륨 4로 크게 하면서 내일 완도 공기질 어떨까,<function_EF>();<function_ZV>(volume=4);<function_IO>(timeframe=1, location="완도")<end>
+P1616,바람 3단계로 설정하고 충전하러 가면서 주말 진도 날씨도 알려줄래,<function_NK>(speed=3);<function_KI>();<function_MO>(timeframe=2, location="진도")<end>
+P1617,조명 2로 적당히 하고 이력 연동 해제하면서 월요일 신안 공기질도 확인해줘,<function_WN>(brightness=2);<function_BP>(enable=False);<function_IO>(timeframe=3, location="신안")<end>
+P1618,실험실에서 청정하고 방해금지 해제하면서 화요일 홍성 날씨도 궁금해,<function_FF>(position="실험실");<function_BS>(enable=False);<function_MO>(timeframe=4, location="홍성")<end>
+P1619,볼륨 3으로 올리고 감지 수준 올리면서 수요일 예산 공기질 어떨까,<function_ZV>(volume=3);<function_QD>(type=1);<function_IO>(timeframe=5, location="예산")<end>
+P1620,공기청정 가동하고 바람 1로 약하게 하면서 목요일 태안 날씨도 알려줄래,<function_PG>();<function_NK>(speed=1);<function_MO>(timeframe=6, location="태안")<end>
+P1621,오늘 하루 참 좋았다이가 그리고 청정도 좀 해주시소,<function_MR>();<function_PG>()<end>
+P1622,새로운 취미 생겼어잉게 그런데 내일 광주 날씨 어떨랑게,<function_MR>();<function_MO>(timeframe=1, location="광주")<end>
+P1623,요즘 운동 재미가 쏠쏠허유 그리고 볼륨 좀 올려주게유,<function_MR>();<function_ZV>(volume=3)<end>
+P1624,친구랑 영화 보기로 했지게 그런데 현재 춘천 공기질 어떨감,<function_MR>();<function_IO>(timeframe=0, location="춘천")<end>
+P1625,새로 배운 요리 맛있었수다 그리고 제주 내일 날씨 어떠우꽈,<function_MR>();<function_MO>(timeframe=1, location="제주")<end>
+P1626,오늘 정말 바쁜 하루였어 그래도 청정 켜주고 충전도 하러 가줘,<function_MR>();<function_PG>();<function_KI>()<end>
+P1627,새로운 프로젝트 시작했는데 기대돼 그리고 거실 청정하고 내일 서울 날씨도 알려줘,<function_MR>();<function_FF>(position="거실");<function_MO>(timeframe=1, location="서울")<end>
+P1628,드라마 정주행하느라 밤새웠어 그런데 볼륨 2로 낮춰주고 주말 부산 공기질 어떨까,<function_MR>();<function_ZV>(volume=2);<function_IO>(timeframe=2, location="부산")<end>
+P1629,친구가 추천해준 책 재밌더라 그리고 바람 세기 올리고 월요일 대구 날씨 궁금해,<function_MR>();<function_NK>(speed=3);<function_MO>(timeframe=3, location="대구")<end>
+P1630,오늘 헬스장 가서 운동했어 개운해 그런데 LED 밝기 4로 올리고 화요일 인천 공기질 확인해줘,<function_MR>();<function_WN>(brightness=4);<function_IO>(timeframe=4, location="인천")<end>
+P1631,새로운 습관 만들려고 노력 중이야 그리고 감지 민감도 높이고 수요일 울산 날씨 알려줘,<function_MR>();<function_QD>(type=1);<function_MO>(timeframe=5, location="울산")<end>
+P1632,주말에 가족들과 시간 보낼 예정이야 그런데 방해금지 모드 켜주고 목요일 수원 공기질 어떨까,<function_MR>();<function_BS>(enable=True);<function_IO>(timeframe=6, location="수원")<end>
+P1633,요즘 스트레스가 많았는데 그래도 버텨냈어 그리고 전체 청정 가동하고 금요일 창원 날씨 궁금해,<function_MR>();<function_EF>();<function_MO>(timeframe=7, location="창원")<end>
+P1634,새로 발견한 카페 분위기 최고야 그런데 데이터 연동 켜주고 토요일 성남 공기질 알려줘,<function_MR>();<function_BP>(enable=True);<function_IO>(timeframe=8, location="성남")<end>
+P1635,오늘 회사에서 칭찬받았어 기뻐 그리고 침실 청정하고 현재 고양 날씨 어떨까,<function_MR>();<function_FF>(position="침실");<function_MO>(timeframe=0, location="고양")<end>
+P1636,음악실에서 청정해주시소 그리고 목요일 포항 날씨 어찌되노,<function_FF>(position="음악실");<function_MO>(timeframe=6, location="포항")<end>
+P1637,볼륨 1로 해주잉게 그리고 금요일 경주 공기질 어떨랑게,<function_ZV>(volume=1);<function_IO>(timeframe=7, location="경주")<end>
+P1638,바람 세기 3으로 올려주게유 그리고 토요일 안동 날씨 어떨까유,<function_NK>(speed=3);<function_MO>(timeframe=8, location="안동")<end>
+P1639,LED 2단계로 해주지게 그리고 현재 구미 공기질 어떨감,<function_WN>(brightness=2);<function_IO>(timeframe=0, location="구미")<end>
+P1640,전체 청정해주우다 그리고 내일 영주 날씨 어떠우꽈,<function_EF>();<function_MO>(timeframe=1, location="영주")<end>
+P1641,사무실 청정 좀 해주시소 그리고 바람도 4단계로 올려주이소,<function_FF>(position="사무실");<function_NK>(speed=4)<end>
+P1642,감도 높게 해주잉게 그리고 볼륨도 3으로 올려주랑게,<function_QD>(type=1);<function_ZV>(volume=3)<end>
+P1643,충전하러 가주게유 그리고 조명도 1단계로 낮춰주허유,<function_KI>();<function_WN>(brightness=1)<end>
+P1644,방해금지 모드 켜주지게 그리고 데이터 연동도 해주구만,<function_BS>(enable=True);<function_BP>(enable=True)<end>
+P1645,공기청정 실행해주우다 그리고 감도도 보통으로 해주쿠다,<function_PG>();<function_QD>(type=0)<end>
+P1646,잠깐, 거실에서 청정 좀 해줘,<function_FF>(position="거실")<end>
+P1647,아, 맞다 볼륨 2로 조정해줄래,<function_ZV>(volume=2)<end>
+P1648,그런데 내일 날씨 어떨까 궁금해,<function_MO>(timeframe=1, location="0")<end>
+P1649,어라, 바람 세기 좀 올려줄 수 있어?,<function_NK>(speed=3)<end>
+P1650,아이고, 충전 좀 하러 가볼까,<function_KI>()<end>
+P1651,그래, 조명 밝게 해주고 주방에서도 청정해줘,<function_WN>(brightness=4);<function_FF>(position="주방")<end>
+P1652,음, 감도 조정하고 주말 공기질도 확인해줄래,<function_QD>(type=1);<function_IO>(timeframe=2, location="0")<end>
+P1653,어디서, 방해금지 해제하고 월요일 서울 날씨도 알려줘,<function_BS>(enable=False);<function_MO>(timeframe=3, location="서울")<end>
+P1654,야시, 전체 청정 시작하고 화요일 부산 공기질도 궁금해,<function_EF>();<function_IO>(timeframe=4, location="부산")<end>
+P1655,아이고메, 볼륨 올리고 수요일 제주 날씨도 보여줘,<function_ZV>(volume=4);<function_MO>(timeframe=5, location="제주")<end>
+P1656,혹시 서재에서 청정 가능해?,<function_FF>(position="서재")<end>
+P1657,만약에 내일 비 온다면 미리 알려줄 수 있어?,<function_MO>(timeframe=1, location="0")<end>
+P1658,가능하다면 볼륨 좀 낮춰줄래?,<function_ZV>(volume=1)<end>
+P1659,시간 되면 충전도 하러 가줘,<function_KI>()<end>
+P1660,괜찮다면 바람 세기도 조정해줄 수 있어?,<function_NK>(speed=2)<end>
+P1661,우선 청정부터 켜줘,<function_PG>()<end>
+P1662,먼저 조명 밝기 조정하고,<function_WN>(brightness=3)<end>
+P1663,그다음에 감도도 설정해줘,<function_QD>(type=0)<end>
+P1664,마지막으로 공기질도 확인해줄래?,<function_IO>(timeframe=0, location="0")<end>
+P1665,일단 아이방에서 청정하고,<function_FF>(position="아이방")<end>
+P1666,그 후에 날씨도 알려줘,<function_MO>(timeframe=0, location="0")<end>
+P1667,빨리 충전하러 가줘!,<function_KI>()<end>
+P1668,즉시 전체 청정 시작해!,<function_EF>()<end>
+P1669,당장 볼륨 최대로 올려!,<function_ZV>(volume=4)<end>
+P1670,지금 바로 현재 공기질 확인해줘!,<function_IO>(timeframe=0, location="0")<end>
+P1671,급하게 방해금지 모드 켜줘!,<function_BS>(enable=True)<end>
+P1672,아, 그거 말고 청정 먼저 해줘,<function_PG>()<end>
+P1673,아니야, 볼륨부터 조정하자,<function_ZV>(volume=2)<end>
+P1674,잠깐, 내일 날씨 먼저 확인할게,<function_MO>(timeframe=1, location="0")<end>
+P1675,아무래도 충전이 우선인 것 같아,<function_KI>()<end>
+P1676,역시 바람 세기 조정이 먼저야,<function_NK>(speed=3)<end>
+P1677,안방 청정하면서 볼륨도 맞춰줘,<function_FF>(position="안방");<function_ZV>(volume=2)<end>
+P1678,조명 조정하면서 바람도 올려줘,<function_WN>(brightness=3);<function_NK>(speed=2)<end>
+P1679,충전하면서 감도도 설정해줘,<function_KI>();<function_QD>(type=1)<end>
+P1680,청정하면서 데이터 연동도 켜줘,<function_PG>();<function_BP>(enable=True)<end>
+P1681,방해금지 해제하면서 공기질도 확인해줘,<function_BS>(enable=False);<function_IO>(timeframe=0, location="0")<end>
+P1682,화장실에서 청정하고 동시에 날씨도 알려줘,<function_FF>(position="화장실");<function_MO>(timeframe=0, location="0")<end>
+P1683,볼륨 올리고 동시에 조명도 밝게 해줘,<function_ZV>(volume=3);<function_WN>(brightness=4)<end>
+P1684,바람 세기 조정하고 동시에 충전도 하러 가줘,<function_NK>(speed=4);<function_KI>()<end>
+P1685,전체 청정 시작하고 동시에 감도도 높여줘,<function_EF>();<function_QD>(type=1)<end>
+P1686,데이터 연동 끄고 동시에 방해금지도 켜줘,<function_BP>(enable=False);<function_BS>(enable=True)<end>
+P1687,베란다에서 청정과 함께 공기질도 체크해줘,<function_FF>(position="베란다");<function_IO>(timeframe=0, location="0")<end>
+P1688,볼륨 조정과 함께 내일 날씨도 궁금해,<function_ZV>(volume=1);<function_MO>(timeframe=1, location="0")<end>
+P1689,조명 설정과 함께 바람도 약하게 해줘,<function_WN>(brightness=1);<function_NK>(speed=1)<end>
+P1690,충전과 함께 감도도 낮춰줘,<function_KI>();<function_QD>(type=0)<end>
+P1691,청정 모드와 함께 이력 연동도 해제해줘,<function_PG>();<function_BP>(enable=False)<end>
+P1692,다락방 청정해줄래요? 그럼 내일 대전 날씨도...,<function_FF>(position="다락방");<function_MO>(timeframe=1, location="대전")<end>
+P1693,볼륨 2로... 아니면 3으로... 일단 2로 해줘,<function_ZV>(volume=2)<end>
+P1694,바람이... 음... 4단계로 최대로 해줄 수 있어?,<function_NK>(speed=4)<end>
+P1695,조명을... 어떻게 하지... 3단계로 해줘,<function_WN>(brightness=3)<end>
+P1696,충전을... 응... 지금 하러 가는 게 좋겠어,<function_KI>()<end>
+P1697,지하실 청정해주고... 음... 주말 광주 공기질도 확인해줘,<function_FF>(position="지하실");<function_IO>(timeframe=2, location="광주")<end>
+P1698,감도를... 어디 보자... 높게 설정해주고... 볼륨도... 1로 낮춰줘,<function_QD>(type=1);<function_ZV>(volume=1)<end>
+P1699,전체 청정을... 네... 시작해주고... 그리고... 조명도 2단계로...,<function_EF>();<function_WN>(brightness=2)<end>
+P1700,방해금지... 음... 켜주고... 그다음... 바람도 약하게...,<function_BS>(enable=True);<function_NK>(speed=1)<end>
+P1701,데이터... 뭐였지... 아, 연동을... 해제해주고... 충전도...,<function_BP>(enable=False);<function_KI>()<end>
+P1702,창고에서 청정 시작하고 월요일 전주 날씨 확인하고 볼륨도 3으로 올려줘,<function_FF>(position="창고");<function_MO>(timeframe=3, location="전주");<function_ZV>(volume=3)<end>
+P1703,바람 2단계로 맞추고 화요일 목포 공기질 체크하고 조명도 4로 최대한 밝게 해줘,<function_NK>(speed=2);<function_IO>(timeframe=4, location="목포");<function_WN>(brightness=4)<end>
+P1704,감지 민감도 올리고 수요일 순천 날씨 알아보고 충전도 하러 가줘,<function_QD>(type=1);<function_MO>(timeframe=5, location="순천");<function_KI>()<end>
+P1705,전체 청정 가동하고 목요일 여수 공기질 확인하고 방해금지도 켜줘,<function_EF>();<function_IO>(timeframe=6, location="여수");<function_BS>(enable=True)<end>
+P1706,로비에서 청정하고 금요일 나주 날씨 보고 데이터 연동도 활성화해줘,<function_FF>(position="로비");<function_MO>(timeframe=7, location="나주");<function_BP>(enable=True)<end>
+P1707,볼륨 1로 조용히 하고 토요일 광양 공기질 체크하고 바람도 3단계로 올려줘,<function_ZV>(volume=1);<function_IO>(timeframe=8, location="광양");<function_NK>(speed=3)<end>
+P1708,조명 2단계로 설정하고 현재 담양 날씨 확인하고 감도도 낮게 조정해줘,<function_WN>(brightness=2);<function_MO>(timeframe=0, location="담양");<function_QD>(type=0)<end>
+P1709,접수실에서 청정하고 내일 곡성 공기질 알아보고 충전도 하러 가줘,<function_FF>(position="접수실");<function_IO>(timeframe=1, location="곡성");<function_KI>()<end>
+P1710,공기청정 실행하고 주말 구례 날씨 체크하고 방해금지도 해제해줘,<function_PG>();<function_MO>(timeframe=2, location="구례");<function_BS>(enable=False)<end>
+P1711,침실에서 청정해주시소,<function_FF>(position="침실")<end>
+P1712,오늘 대구 공기 어때?,<function_IO>(timeframe=0, location="대구")<end>
+P1713,볼륨 3단계로 높여줘,<function_ZV>(volume=3)<end>
+P1714,바람 좀 세게 불어주라,<function_NK>(speed=4)<end>
+P1715,회의실 청정하고 내일 서울 날씨도 알려줘,<function_FF>(position="회의실");<function_MO>(timeframe=1, location="서울")<end>
+P1716,LED 밝기 좀 낮춰주세요,<function_WN>(brightness=1)<end>
+P1717,감지 민감도 일반으로 설정해줘,<function_QD>(type=0)<end>
+P1718,충전하러 가게 해주소,<function_KI>()<end>
+P1719,전체 청정 모드 켜줘,<function_EF>()<end>
+P1720,방해금지 모드 활성화해줘,<function_BS>(enable=True)<end>
+P1721,공기질 이력 확인하고 싶어,<function_BP>(enable=True)<end>
+P1722,거실 청정하고 볼륨도 2로 조정해줘,<function_FF>(position="거실");<function_ZV>(volume=2)<end>
+P1723,모레 부산 날씨 궁금하네,<function_MO>(timeframe=2, location="부산")<end>
+P1724,내일 광주 공기질 체크해줘,<function_IO>(timeframe=1, location="광주")<end>
+P1725,바람 세기 1단계로 줄여줘,<function_NK>(speed=1)<end>
+P1726,LED 최대 밝기로 설정해주세요,<function_WN>(brightness=4)<end>
+P1727,감지를 좀 더 민감하게 해줄래?,<function_QD>(type=1)<end>
+P1728,주방에서 청정하고 싶어요,<function_FF>(position="주방")<end>
+P1729,공기청정 시작해줘,<function_PG>()<end>
+P1730,볼륨 최대로 올려주라,<function_ZV>(volume=4)<end>
+P1731,사무실에서 청정 실행하고 오늘 인천 공기 확인해줘,<function_FF>(position="사무실");<function_IO>(timeframe=0, location="인천")<end>
+P1732,LED 중간 밝기로 설정하고 바람도 2단계로 조정해주세요,<function_WN>(brightness=2);<function_NK>(speed=2)<end>
+P1733,방해금지 모드 해제하고 전체 청정도 시작해줘,<function_BS>(enable=False);<function_EF>()<end>
+P1734,안방에서 청정하고 3일 후 대전 날씨 보여줘,<function_FF>(position="안방");<function_MO>(timeframe=3, location="대전")<end>
+P1735,볼륨 조용히 하고 충전하러 가게 해주소,<function_ZV>(volume=1);<function_KI>()<end>
+P1736,감지 일반모드로 하고 공기질 이력도 켜줘,<function_QD>(type=0);<function_BP>(enable=True)<end>
+P1737,서재 청정하고 바람 최대로 틀어주세요,<function_FF>(position="서재");<function_NK>(speed=4)<end>
+P1738,LED 어둡게 하고 5일 후 제주 날씨 알려줘,<function_WN>(brightness=1);<function_MO>(timeframe=5, location="제주")<end>
+P1739,공기청정 켜고 오늘 수원 공기 어떤지 확인해줘,<function_PG>();<function_IO>(timeframe=0, location="수원")<end>
+P1740,볼륨 3으로 올리고 방해금지도 활성화해주세요,<function_ZV>(volume=3);<function_BS>(enable=True)<end>
+P1741,강의실에서 청정하고 감지도 민감하게 설정해줘,<function_FF>(position="강의실");<function_QD>(type=1)<end>
+P1742,전체 청정 시작하고 내일 청주 날씨도 체크해줘,<function_EF>();<function_MO>(timeframe=1, location="청주")<end>
+P1743,LED 밝게 하고 바람 약하게 조정해주세요,<function_WN>(brightness=4);<function_NK>(speed=1)<end>
+P1744,충전 이동하고 공기질 이력도 확인하게 해줘,<function_KI>();<function_BP>(enable=True)<end>
+P1745,아이방에서 청정하고 모레 춘천 공기질 알려줘,<function_FF>(position="아이방");<function_IO>(timeframe=2, location="춘천")<end>
+P1746,볼륨 2단계로 하고 방해금지 해제해주세요,<function_ZV>(volume=2);<function_BS>(enable=False)<end>
+P1747,공기청정 실행하고 LED도 중간으로 설정해줘,<function_PG>();<function_WN>(brightness=2)<end>
+P1748,화장실 청정하고 감지 일반모드로 해주세요,<function_FF>(position="화장실");<function_QD>(type=0)<end>
+P1749,바람 3단계로 올리고 4일 후 강릉 날씨 보여줘,<function_NK>(speed=3);<function_MO>(timeframe=4, location="강릉")<end>
+P1750,전체 청정하고 볼륨 최대로 올려주라,<function_EF>();<function_ZV>(volume=4)<end>
+P1751,베란다 청정하고 충전 이동시키고 오늘 포항 공기질도 확인해줘,<function_FF>(position="베란다");<function_KI>();<function_IO>(timeframe=0, location="포항")<end>
+P1752,LED 어둡게 하고 바람 2단계로 하고 방해금지도 켜줘,<function_WN>(brightness=1);<function_NK>(speed=2);<function_BS>(enable=True)<end>
+P1753,공기청정 실행하고 볼륨 3으로 올리고 내일 원주 날씨 알려줘,<function_PG>();<function_ZV>(volume=3);<function_MO>(timeframe=1, location="원주")<end>
+P1754,다락방 청정하고 감지 민감하게 하고 공기질 이력 켜주세요,<function_FF>(position="다락방");<function_QD>(type=1);<function_BP>(enable=True)<end>
+P1755,전체 청정하고 LED 밝게 하고 모레 목포 공기질 체크해줘,<function_EF>();<function_WN>(brightness=4);<function_IO>(timeframe=2, location="목포")<end>
+P1756,아늘 서울 날씨 어떨꼬?,<function_MO>(timeframe=1, location="서울")<end>
+P1757,거실에서 공기 청정해주시소,<function_FF>(position="거실")<end>
+P1758,볼륨 좀 키워주소, 3단계로,<function_ZV>(volume=3)<end>
+P1759,바람 세기 약하게 해주면 좋겠네유,<function_NK>(speed=1)<end>
+P1760,LED 불빛 밝게 해주겠소?,<function_WN>(brightness=4)<end>
+P1761,사무실에서 청정하고 내일 대구 날씨도 알려주시소,<function_FF>(position="사무실");<function_MO>(timeframe=1, location="대구")<end>
+P1762,감지를 민감하게 설정해주시게유,<function_QD>(type=1)<end>
+P1763,충전하러 가게 해주소,<function_KI>()<end>
+P1764,공기 전체적으로 깨끗하게 해주실래잉?,<function_EF>()<end>
+P1765,방해금지 모드 켜주면 좋겠네유,<function_BS>(enable=True)<end>
+P1766,공기질 이력 확인하고 싶은디유,<function_BP>(enable=True)<end>
+P1767,침실 청정하고 볼륨 2로 해주시게,<function_FF>(position="침실");<function_ZV>(volume=2)<end>
+P1768,모레 광주 날씨 어떨꼬잉?,<function_MO>(timeframe=2, location="광주")<end>
+P1769,오늘 부산 공기질 궁금하네유,<function_IO>(timeframe=0, location="부산")<end>
+P1770,바람 4단계로 올려주시게감,<function_NK>(speed=4)<end>
+P1771,LED 2단계로 조정해주시소,<function_WN>(brightness=2)<end>
+P1772,감지 일반으로 해주면 좋겠구만,<function_QD>(type=0)<end>
+P1773,주방 청정하고 충전도 시켜주소,<function_FF>(position="주방");<function_KI>()<end>
+P1774,전체 청정하고 내일 울산 날씨 어떨꼬?,<function_EF>();<function_MO>(timeframe=1, location="울산")<end>
+P1775,방해금지 해제하고 볼륨 올려주시게유,<function_BS>(enable=False);<function_ZV>(volume=3)<end>
+P1776,공기질 이력 끄고 바람 2단계로 해주소,<function_BP>(enable=False);<function_NK>(speed=2)<end>
+P1777,안방에서 청정하고 LED 밝게 하고 모레 천안 공기질 보여줘,<function_FF>(position="안방");<function_WN>(brightness=4);<function_IO>(timeframe=2, location="천안")<end>
+P1778,서재 청정해주우다,<function_FF>(position="서재")<end>
+P1779,오늘 제주 날씨 어떠우꽈?,<function_MO>(timeframe=0, location="제주")<end>
+P1780,볼륨 1단계로 낮춰주우다,<function_ZV>(volume=1)<end>
+P1781,바람 센 걸로 해주우꽈,<function_NK>(speed=4)<end>
+P1782,불빛 어둡게 해주우다,<function_WN>(brightness=1)<end>
+P1783,화장실 청정하고 내일 서귀포 공기 확인해주우다,<function_FF>(position="화장실");<function_IO>(timeframe=1, location="서귀포")<end>
+P1784,감지 민감하게 설정해주우꽈,<function_QD>(type=1)<end>
+P1785,충전 이동시켜주우다,<function_KI>()<end>
+P1786,공기 전체적으로 깨끗하게 해주우다,<function_EF>()<end>
+P1787,방해금지 켜주우꽈,<function_BS>(enable=True)<end>
+P1788,공기질 기록 보고 싶우다,<function_BP>(enable=True)<end>
+P1789,거실 청정하고 볼륨 최대로 해주우다,<function_FF>(position="거실");<function_ZV>(volume=4)<end>
+P1790,3일 후 창원 날씨 어떠우꽈?,<function_MO>(timeframe=3, location="창원")<end>
+P1791,오늘 김해 공기질 궁금하우다,<function_IO>(timeframe=0, location="김해")<end>
+P1792,바람 약하게 조정해주우다,<function_NK>(speed=1)<end>
+P1793,LED 3단계로 밝게 해주우꽈,<function_WN>(brightness=3)<end>
+P1794,감지를 일반모드로 해주우다,<function_QD>(type=0)<end>
+P1795,아이방 청정하고 충전하러 보내주우다,<function_FF>(position="아이방");<function_KI>()<end>
+P1796,전체 청정하고 내일 속초 날씨도 알려주우다,<function_EF>();<function_MO>(timeframe=1, location="속초")<end>
+P1797,방해금지 끄고 볼륨 2로 해주우꽈,<function_BS>(enable=False);<function_ZV>(volume=2)<end>
+P1798,공기질 이력 켜고 바람 센 걸로 해주우다,<function_BP>(enable=True);<function_NK>(speed=4)<end>
+P1799,베란다 청정하고 LED 어둡게 하고 모레 강릉 공기질 체크해주우다,<function_FF>(position="베란다");<function_WN>(brightness=1);<function_IO>(timeframe=2, location="강릉")<end>
+P1800,공기청정기 켜줘,<function_PG>()<end>
+P1801,내일 인천 날씨 궁금해,<function_MO>(timeframe=1, location="인천")<end>
+P1802,오늘 성남 공기질 어때?,<function_IO>(timeframe=0, location="성남")<end>
+P1803,볼륨 2단계로 올려줘,<function_ZV>(volume=2)<end>
+P1804,바람 3단계로 조정해줘,<function_NK>(speed=3)<end>
+P1805,LED 밝기 최대로 해주세요,<function_WN>(brightness=4)<end>
+P1806,감지 민감하게 설정해줘,<function_QD>(type=1)<end>
+P1807,회의실 청정해줘,<function_FF>(position="회의실")<end>
+P1808,충전하러 보내줘,<function_KI>()<end>
+P1809,전체 청정 시작해줘,<function_EF>()<end>
+P1810,방해금지 모드 켜줘,<function_BS>(enable=True)<end>
+P1811,공기질 이력 보고 싶어,<function_BP>(enable=True)<end>
+P1812,침실 청정하고 볼륨 1로 낮춰줘,<function_FF>(position="침실");<function_ZV>(volume=1)<end>
+P1813,모레 고양 날씨 확인해줘,<function_MO>(timeframe=2, location="고양")<end>
+P1814,내일 부천 공기질 체크해줘,<function_IO>(timeframe=1, location="부천")<end>
+P1815,바람 1단계로 약하게 해줘,<function_NK>(speed=1)<end>
+P1816,LED 2단계로 조정해주세요,<function_WN>(brightness=2)<end>
+P1817,감지를 일반으로 변경해줘,<function_QD>(type=0)<end>
+P1818,주방에서 공기청정 해줘,<function_FF>(position="주방")<end>
+P1819,공기청정기 작동시켜줘,<function_PG>()<end>
+P1820,볼륨 최대로 키워줘,<function_ZV>(volume=4)<end>
+P1821,사무실 청정하고 오늘 안양 공기 확인해줘,<function_FF>(position="사무실");<function_IO>(timeframe=0, location="안양")<end>
+P1822,LED 어둡게 하고 바람 2단계로 해줘,<function_WN>(brightness=1);<function_NK>(speed=2)<end>
+P1823,방해금지 해제하고 전체 청정 켜줘,<function_BS>(enable=False);<function_EF>()<end>
+P1824,서재에서 청정하고 3일 후 의정부 날씨 알려줘,<function_FF>(position="서재");<function_MO>(timeframe=3, location="의정부")<end>
+P1825,볼륨 3으로 올리고 충전도 시켜줘,<function_ZV>(volume=3);<function_KI>()<end>
+P1826,감지 민감모드로 하고 공기질 이력도 켜줘,<function_QD>(type=1);<function_BP>(enable=True)<end>
+P1827,안방 청정하고 바람 최대로 틀어줘,<function_FF>(position="안방");<function_NK>(speed=4)<end>
+P1828,LED 3단계로 하고 4일 후 구미 날씨 보여줘,<function_WN>(brightness=3);<function_MO>(timeframe=4, location="구미")<end>
+P1829,공기청정 시작하고 오늘 포항 공기질 확인해줘,<function_PG>();<function_IO>(timeframe=0, location="포항")<end>
+P1830,볼륨 2로 하고 방해금지도 활성화해줘,<function_ZV>(volume=2);<function_BS>(enable=True)<end>
+P1831,강의실에서 청정하고 감지도 일반으로 설정해줘,<function_FF>(position="강의실");<function_QD>(type=0)<end>
+P1832,전체 청정하고 내일 경주 날씨도 체크해줘,<function_EF>();<function_MO>(timeframe=1, location="경주")<end>
+P1833,LED 밝게 하고 바람 약하게 조정해줘,<function_WN>(brightness=4);<function_NK>(speed=1)<end>
+P1834,충전 이동하고 공기질 이력도 확인해줘,<function_KI>();<function_BP>(enable=True)<end>
+P1835,아이방에서 청정하고 모레 안동 공기질 알려줘,<function_FF>(position="아이방");<function_IO>(timeframe=2, location="안동")<end>
+P1836,볼륨 1로 하고 방해금지 해제해줘,<function_ZV>(volume=1);<function_BS>(enable=False)<end>
+P1837,공기청정 실행하고 LED도 2단계로 설정해줘,<function_PG>();<function_WN>(brightness=2)<end>
+P1838,화장실 청정하고 감지 민감모드로 해줘,<function_FF>(position="화장실");<function_QD>(type=1)<end>
+P1839,바람 3단계로 올리고 5일 후 영주 날씨 보여줘,<function_NK>(speed=3);<function_MO>(timeframe=5, location="영주")<end>
+P1840,전체 청정하고 볼륨 최대로 올려줘,<function_EF>();<function_ZV>(volume=4)<end>
+P1841,베란다 청정하고 충전 이동시키고 오늘 순천 공기질 확인해줘,<function_FF>(position="베란다");<function_KI>();<function_IO>(timeframe=0, location="순천")<end>
+P1842,LED 어둡게 하고 바람 2단계로 하고 방해금지도 켜줘,<function_WN>(brightness=1);<function_NK>(speed=2);<function_BS>(enable=True)<end>
+P1843,공기청정 실행하고 볼륨 3으로 올리고 내일 여수 날씨 알려줘,<function_PG>();<function_ZV>(volume=3);<function_MO>(timeframe=1, location="여수")<end>
+P1844,다락방 청정하고 감지 일반으로 하고 공기질 이력 켜줘,<function_FF>(position="다락방");<function_QD>(type=0);<function_BP>(enable=True)<end>
+P1845,전체 청정하고 LED 최대로 하고 모레 나주 공기질 체크해줘,<function_EF>();<function_WN>(brightness=4);<function_IO>(timeframe=2, location="나주")<end>
+P1846,거실에서 청정해주이소,<function_FF>(position="거실")<end>
+P1847,오늘 천안 날씨 어찌되나?,<function_MO>(timeframe=0, location="천안")<end>
+P1848,볼륨 좀 올려주이소, 2단계로,<function_ZV>(volume=2)<end>
+P1849,바람 세게 불어주시소,<function_NK>(speed=4)<end>
+P1850,LED 밝기 중간으로 해주시소,<function_WN>(brightness=3)<end>
+P1851,사무실 청정하고 내일 청주 공기질도 알려주시소,<function_FF>(position="사무실");<function_IO>(timeframe=1, location="청주")<end>
+P1852,감지를 민감하게 설정해주시소,<function_QD>(type=1)<end>
+P1853,충전하러 보내주시소,<function_KI>()<end>
+P1854,공기 전체적으로 깨끗하게 해주시소,<function_EF>()<end>
+P1855,방해금지 모드 켜주시소,<function_BS>(enable=True)<end>
+P1856,공기질 이력 확인하고 싶습니다,<function_BP>(enable=True)<end>
+P1857,침실 청정하고 볼륨 1로 낮춰주시소,<function_FF>(position="침실");<function_ZV>(volume=1)<end>
+P1858,모레 충주 날씨 어찌될까요?,<function_MO>(timeframe=2, location="충주")<end>
+P1859,오늘 아산 공기질 궁금합니다,<function_IO>(timeframe=0, location="아산")<end>
+P1860,바람 1단계로 약하게 해주시소,<function_NK>(speed=1)<end>
+P1861,LED 어둡게 해주시소,<function_WN>(brightness=1)<end>
+P1862,감지를 일반으로 변경해주시소,<function_QD>(type=0)<end>
+P1863,주방에서 공기청정 해주시소,<function_FF>(position="주방")<end>
+P1864,공기청정기 작동시켜주시소,<function_PG>()<end>
+P1865,볼륨 최대로 키워주시소,<function_ZV>(volume=4)<end>
+P1866,서재 청정하고 오늘 서산 공기 확인해주시소,<function_FF>(position="서재");<function_IO>(timeframe=0, location="서산")<end>
+P1867,LED 밝게 하고 바람 3단계로 해주시소,<function_WN>(brightness=4);<function_NK>(speed=3)<end>
+P1868,방해금지 해제하고 전체 청정 켜주시소,<function_BS>(enable=False);<function_EF>()<end>
+P1869,안방에서 청정하고 3일 후 춘천 날씨 알려주시소,<function_FF>(position="안방");<function_MO>(timeframe=3, location="춘천")<end>
+P1870,볼륨 2로 올리고 충전도 시켜주시소,<function_ZV>(volume=2);<function_KI>()<end>
+P1871,감지 민감모드로 하고 공기질 이력도 켜주시소,<function_QD>(type=1);<function_BP>(enable=True)<end>
+P1872,회의실 청정하고 바람 2단계로 틀어주시소,<function_FF>(position="회의실");<function_NK>(speed=2)<end>
+P1873,LED 2단계로 하고 4일 후 삼척 날씨 보여주시소,<function_WN>(brightness=2);<function_MO>(timeframe=4, location="삼척")<end>
+P1874,공기청정 시작하고 오늘 양산 공기질 확인해주시소,<function_PG>();<function_IO>(timeframe=0, location="양산")<end>
+P1875,볼륨 3으로 하고 방해금지도 활성화해주시소,<function_ZV>(volume=3);<function_BS>(enable=True)<end>
+P1876,강의실에서 청정하고 감지도 일반으로 설정해주시소,<function_FF>(position="강의실");<function_QD>(type=0)<end>
+P1877,전체 청정하고 내일 진주 날씨도 체크해주시소,<function_EF>();<function_MO>(timeframe=1, location="진주")<end>
+P1878,LED 최대로 하고 바람 약하게 조정해주시소,<function_WN>(brightness=4);<function_NK>(speed=1)<end>
+P1879,충전 이동하고 공기질 이력도 확인해주시소,<function_KI>();<function_BP>(enable=True)<end>
+P1880,아이방에서 청정하고 모레 통영 공기질 알려주시소,<function_FF>(position="아이방");<function_IO>(timeframe=2, location="통영")<end>
+P1881,볼륨 1로 하고 방해금지 해제해주시소,<function_ZV>(volume=1);<function_BS>(enable=False)<end>
+P1882,공기청정 실행하고 LED도 3단계로 설정해주시소,<function_PG>();<function_WN>(brightness=3)<end>
+P1883,화장실 청정하고 감지 민감모드로 해주시소,<function_FF>(position="화장실");<function_QD>(type=1)<end>
+P1884,바람 4단계로 올리고 5일 후 마산 날씨 보여주시소,<function_NK>(speed=4);<function_MO>(timeframe=5, location="마산")<end>
+P1885,전체 청정하고 볼륨 최대로 올려주시소,<function_EF>();<function_ZV>(volume=4)<end>
+P1886,베란다 청정하고 충전 이동시키고 오늘 김해 공기질 확인해주시소,<function_FF>(position="베란다");<function_KI>();<function_IO>(timeframe=0, location="김해")<end>
+P1887,LED 어둡게 하고 바람 2단계로 하고 방해금지도 켜주시소,<function_WN>(brightness=1);<function_NK>(speed=2);<function_BS>(enable=True)<end>
+P1888,공기청정 실행하고 볼륨 2로 올리고 내일 창원 날씨 알려주시소,<function_PG>();<function_ZV>(volume=2);<function_MO>(timeframe=1, location="창원")<end>
+P1889,다락방 청정하고 감지 일반으로 하고 공기질 이력 켜주시소,<function_FF>(position="다락방");<function_QD>(type=0);<function_BP>(enable=True)<end>
+P1890,전체 청정하고 LED 밝게 하고 모레 거제 공기질 체크해주시소,<function_EF>();<function_WN>(brightness=4);<function_IO>(timeframe=2, location="거제")<end>
+P1891,거실에서 청정해주겠어잉?,<function_FF>(position="거실")<end>
+P1892,오늘 목포 날씨 어떨꼬?,<function_MO>(timeframe=0, location="목포")<end>
+P1893,볼륨 좀 올려주랑게, 3단계로,<function_ZV>(volume=3)<end>
+P1894,바람 세게 불어주시랑게,<function_NK>(speed=4)<end>
+P1895,LED 밝기 중간으로 해주시여,<function_WN>(brightness=3)<end>
+P1896,사무실 청정하고 내일 광주 공기질도 알려주시잉,<function_FF>(position="사무실");<function_IO>(timeframe=1, location="광주")<end>
+P1897,감지를 민감하게 설정해주랑게,<function_QD>(type=1)<end>
+P1898,충전하러 보내주시잉,<function_KI>()<end>
+P1899,공기 전체적으로 깨끗하게 해주실래잉?,<function_EF>()<end>
+P1900,방해금지 모드 켜주시여,<function_BS>(enable=True)<end>
+P1901,공기질 이력 확인하고 싶다잉,<function_BP>(enable=True)<end>
+P1902,침실 청정하고 볼륨 2로 낮춰주랑게,<function_FF>(position="침실");<function_ZV>(volume=2)<end>
+P1903,모레 여수 날씨 어떨꼬잉?,<function_MO>(timeframe=2, location="여수")<end>
+P1904,오늘 순천 공기질 궁금하다잉,<function_IO>(timeframe=0, location="순천")<end>
+P1905,바람 1단계로 약하게 해주시여,<function_NK>(speed=1)<end>
+P1906,LED 어둡게 해주랑게,<function_WN>(brightness=1)<end>
+P1907,감지를 일반으로 변경해주시잉,<function_QD>(type=0)<end>
+P1908,주방에서 공기청정 해주시여,<function_FF>(position="주방")<end>
+P1909,공기청정기 작동시켜주랑게,<function_PG>()<end>
+P1910,볼륨 최대로 키워주시잉,<function_ZV>(volume=4)<end>
+P1911,서재 청정하고 오늘 나주 공기 확인해주시여,<function_FF>(position="서재");<function_IO>(timeframe=0, location="나주")<end>
+P1912,LED 밝게 하고 바람 2단계로 해주랑게,<function_WN>(brightness=4);<function_NK>(speed=2)<end>
+P1913,방해금지 해제하고 전체 청정 켜주시잉,<function_BS>(enable=False);<function_EF>()<end>
+P1914,안방에서 청정하고 3일 후 해남 날씨 알려주시여,<function_FF>(position="안방");<function_MO>(timeframe=3, location="해남")<end>
+P1915,볼륨 1로 올리고 충전도 시켜주랑게,<function_ZV>(volume=1);<function_KI>()<end>
+P1916,감지 민감모드로 하고 공기질 이력도 켜주시잉,<function_QD>(type=1);<function_BP>(enable=True)<end>
+P1917,회의실 청정하고 바람 3단계로 틀어주시여,<function_FF>(position="회의실");<function_NK>(speed=3)<end>
+P1918,LED 2단계로 하고 4일 후 완도 날씨 보여주랑게,<function_WN>(brightness=2);<function_MO>(timeframe=4, location="완도")<end>
+P1919,공기청정 시작하고 오늘 영암 공기질 확인해주시잉,<function_PG>();<function_IO>(timeframe=0, location="영암")<end>
+P1920,볼륨 4로 하고 방해금지도 활성화해주시여,<function_ZV>(volume=4);<function_BS>(enable=True)<end>
+P1921,강의실에서 청정하고 감지도 일반으로 설정해주랑게,<function_FF>(position="강의실");<function_QD>(type=0)<end>
+P1922,전체 청정하고 내일 담양 날씨도 체크해주시잉,<function_EF>();<function_MO>(timeframe=1, location="담양")<end>
+P1923,LED 최대로 하고 바람 약하게 조정해주시여,<function_WN>(brightness=4);<function_NK>(speed=1)<end>
+P1924,충전 이동하고 공기질 이력도 확인해주랑게,<function_KI>();<function_BP>(enable=True)<end>
+P1925,아이방에서 청정하고 모레 장성 공기질 알려주시잉,<function_FF>(position="아이방");<function_IO>(timeframe=2, location="장성")<end>
+P1926,볼륨 3으로 하고 방해금지 해제해주시여,<function_ZV>(volume=3);<function_BS>(enable=False)<end>
+P1927,공기청정 실행하고 LED도 1단계로 설정해주랑게,<function_PG>();<function_WN>(brightness=1)<end>
+P1928,화장실 청정하고 감지 민감모드로 해주시잉,<function_FF>(position="화장실");<function_QD>(type=1)<end>
+P1929,바람 4단계로 올리고 5일 후 곡성 날씨 보여주시여,<function_NK>(speed=4);<function_MO>(timeframe=5, location="곡성")<end>
+P1930,전체 청정하고 볼륨 2로 올려주랑게,<function_EF>();<function_ZV>(volume=2)<end>
+P1931,베란다 청정하고 충전 이동시키고 오늘 구례 공기질 확인해주시잉,<function_FF>(position="베란다");<function_KI>();<function_IO>(timeframe=0, location="구례")<end>
+P1932,LED 3단계로 하고 바람 1단계로 하고 방해금지도 켜주시여,<function_WN>(brightness=3);<function_NK>(speed=1);<function_BS>(enable=True)<end>
+P1933,공기청정 실행하고 볼륨 최대로 올리고 내일 고흥 날씨 알려주랑게,<function_PG>();<function_ZV>(volume=4);<function_MO>(timeframe=1, location="고흥")<end>
+P1934,다락방 청정하고 감지 일반으로 하고 공기질 이력 켜주시잉,<function_FF>(position="다락방");<function_QD>(type=0);<function_BP>(enable=True)<end>
+P1935,전체 청정하고 LED 어둡게 하고 모레 보성 공기질 체크해주시여,<function_EF>();<function_WN>(brightness=1);<function_IO>(timeframe=2, location="보성")<end>
+P1936,거실에서 청정해주니,<function_FF>(position="거실")<end>
+P1937,오늘 대전 날씨 어때유?,<function_MO>(timeframe=0, location="대전")<end>
+P1938,볼륨 좀 올려주유, 2단계로,<function_ZV>(volume=2)<end>
+P1939,바람 세게 불어주허니,<function_NK>(speed=4)<end>
+P1940,LED 밝기 중간으로 해주게유,<function_WN>(brightness=3)<end>
+P1941,사무실 청정하고 내일 천안 공기질도 알려주허니,<function_FF>(position="사무실");<function_IO>(timeframe=1, location="천안")<end>
+P1942,감지를 민감하게 설정해주다유,<function_QD>(type=1)<end>
+P1943,충전하러 보내주허유,<function_KI>()<end>
+P1944,공기 전체적으로 깨끗하게 해주다유,<function_EF>()<end>
+P1945,방해금지 모드 켜주게유,<function_BS>(enable=True)<end>
+P1946,공기질 이력 확인하고 싶다유,<function_BP>(enable=True)<end>
+P1947,침실 청정하고 볼륨 3으로 낮춰주허니,<function_FF>(position="침실");<function_ZV>(volume=3)<end>
+P1948,모레 청주 날씨 어때유?,<function_MO>(timeframe=2, location="청주")<end>
+P1949,오늘 충주 공기질 궁금하다유,<function_IO>(timeframe=0, location="충주")<end>
+P1950,바람 1단계로 약하게 해주허유,<function_NK>(speed=1)<end>
+P1951,LED 어둡게 해주다유,<function_WN>(brightness=1)<end>
+P1952,감지를 일반으로 변경해주게유,<function_QD>(type=0)<end>
+P1953,주방에서 공기청정 해주허니,<function_FF>(position="주방")<end>
+P1954,공기청정기 작동시켜주다유,<function_PG>()<end>
+P1955,볼륨 최대로 키워주허유,<function_ZV>(volume=4)<end>
+P1956,서재 청정하고 오늘 아산 공기 확인해주게유,<function_FF>(position="서재");<function_IO>(timeframe=0, location="아산")<end>
+P1957,LED 밝게 하고 바람 2단계로 해주허니,<function_WN>(brightness=4);<function_NK>(speed=2)<end>
+P1958,방해금지 해제하고 전체 청정 켜주다유,<function_BS>(enable=False);<function_EF>()<end>
+P1959,안방에서 청정하고 3일 후 서산 날씨 알려주허유,<function_FF>(position="안방");<function_MO>(timeframe=3, location="서산")<end>
+P1960,볼륨 1로 올리고 충전도 시켜주게유,<function_ZV>(volume=1);<function_KI>()<end>
+P1961,감지 민감모드로 하고 공기질 이력도 켜주허니,<function_QD>(type=1);<function_BP>(enable=True)<end>
+P1962,회의실 청정하고 바람 3단계로 틀어주다유,<function_FF>(position="회의실");<function_NK>(speed=3)<end>
+P1963,LED 2단계로 하고 4일 후 당진 날씨 보여주허유,<function_WN>(brightness=2);<function_MO>(timeframe=4, location="당진")<end>
+P1964,공기청정 시작하고 오늘 공주 공기질 확인해주게유,<function_PG>();<function_IO>(timeframe=0, location="공주")<end>
+P1965,볼륨 4로 하고 방해금지도 활성화해주허니,<function_ZV>(volume=4);<function_BS>(enable=True)<end>
+P1966,강의실에서 청정하고 감지도 일반으로 설정해주다유,<function_FF>(position="강의실");<function_QD>(type=0)<end>
+P1967,전체 청정하고 내일 논산 날씨도 체크해주허유,<function_EF>();<function_MO>(timeframe=1, location="논산")<end>
+P1968,LED 최대로 하고 바람 약하게 조정해주게유,<function_WN>(brightness=4);<function_NK>(speed=1)<end>
+P1969,충전 이동하고 공기질 이력도 확인해주허니,<function_KI>();<function_BP>(enable=True)<end>
+P1970,아이방에서 청정하고 모레 계룡 공기질 알려주다유,<function_FF>(position="아이방");<function_IO>(timeframe=2, location="계룡")<end>
+P1971,볼륨 3으로 하고 방해금지 해제해주허유,<function_ZV>(volume=3);<function_BS>(enable=False)<end>
+P1972,공기청정 실행하고 LED도 1단계로 설정해주게유,<function_PG>();<function_WN>(brightness=1)<end>
+P1973,화장실 청정하고 감지 민감모드로 해주허니,<function_FF>(position="화장실");<function_QD>(type=1)<end>
+P1974,바람 4단계로 올리고 5일 후 보령 날씨 보여주다유,<function_NK>(speed=4);<function_MO>(timeframe=5, location="보령")<end>
+P1975,전체 청정하고 볼륨 2로 올려주허유,<function_EF>();<function_ZV>(volume=2)<end>
+P1976,베란다 청정하고 충전 이동시키고 오늘 금산 공기질 확인해주게유,<function_FF>(position="베란다");<function_KI>();<function_IO>(timeframe=0, location="금산")<end>
+P1977,LED 3단계로 하고 바람 1단계로 하고 방해금지도 켜주허니,<function_WN>(brightness=3);<function_NK>(speed=1);<function_BS>(enable=True)<end>
+P1978,공기청정 실행하고 볼륨 최대로 올리고 내일 연기군 날씨 알려주다유,<function_PG>();<function_ZV>(volume=4);<function_MO>(timeframe=1, location="연기군")<end>
+P1979,다락방 청정하고 감지 일반으로 하고 공기질 이력 켜주허유,<function_FF>(position="다락방");<function_QD>(type=0);<function_BP>(enable=True)<end>
+P1980,전체 청정하고 LED 어둡게 하고 모레 세종 공기질 체크해주게유,<function_EF>();<function_WN>(brightness=1);<function_IO>(timeframe=2, location="세종")<end>
+P1981,거실에서 청정해주지게,<function_FF>(position="거실")<end>
+P1982,오늘 춘천 날씨 어때감?,<function_MO>(timeframe=0, location="춘천")<end>
+P1983,볼륨 좀 올려주지게, 2단계로,<function_ZV>(volume=2)<end>
+P1984,바람 세게 불어주허지,<function_NK>(speed=4)<end>
+P1985,LED 밝기 중간으로 해주구만,<function_WN>(brightness=3)<end>
+P1986,사무실 청정하고 내일 강릉 공기질도 알려주지게,<function_FF>(position="사무실");<function_IO>(timeframe=1, location="강릉")<end>
+P1987,감지를 민감하게 설정해주당,<function_QD>(type=1)<end>
+P1988,충전하러 보내주허지,<function_KI>()<end>
+P1989,공기 전체적으로 깨끗하게 해주구만,<function_EF>()<end>
+P1990,방해금지 모드 켜주지게,<function_BS>(enable=True)<end>
+P1991,공기질 이력 확인하고 싶당,<function_BP>(enable=True)<end>
+P1992,침실 청정하고 볼륨 3으로 낮춰주허지,<function_FF>(position="침실");<function_ZV>(volume=3)<end>
+P1993,모레 원주 날씨 어때감?,<function_MO>(timeframe=2, location="원주")<end>
+P1994,오늘 속초 공기질 궁금하당,<function_IO>(timeframe=0, location="속초")<end>
+P1995,바람 1단계로 약하게 해주지게,<function_NK>(speed=1)<end>
+P1996,LED 어둡게 해주구만,<function_WN>(brightness=1)<end>
+P1997,감지를 일반으로 변경해주당,<function_QD>(type=0)<end>
+P1998,주방에서 공기청정 해주허지,<function_FF>(position="주방")<end>
+P1999,공기청정기 작동시켜주구만,<function_PG>()<end>
+P2000,볼륨 최대로 키워주지게,<function_ZV>(volume=4)<end>
